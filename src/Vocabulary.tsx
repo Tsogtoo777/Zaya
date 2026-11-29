@@ -539,7 +539,20 @@ const words: Entry[] = [
 {en:"undergo",mn:"дамжих; хийлгэх; туулж өнгөрүүлэх",ipa:"/ˌʌndəˈɡəʊ/",pos:"verb",example:"The equipment will undergo a full inspection tomorrow.",translation:"Тоног төхөөрөмж маргааш бүрэн үзлэгт орно.",level:"B2"},
 {en:"validate",mn:"баталгаажуулах; хүчинтэй эсэхийг шалгах",ipa:"/ˈvælɪdeɪt/",pos:"verb",example:"The application validates each entry before saving.",translation:"Апп хадгалахаас өмнө бичлэг бүрийг баталгаажуулдаг.",level:"B2"},
 {en:"whereas",mn:"харин; гэтэл",ipa:"/ˌweərˈæz/",pos:"conjunction",example:"The first method is fast, whereas the second is more accurate.",translation:"Эхний арга хурдан, харин хоёр дахь нь илүү нарийвчлалтай.",level:"B2"},
-{en:"withdraw",mn:"буцаан татах; гарах",ipa:"/wɪðˈdrɔː/",pos:"verb",example:"The supplier decided to withdraw its offer.",translation:"Нийлүүлэгч саналаа буцаан татахаар шийдсэн.",level:"B2"}
+{en:"withdraw",mn:"буцаан татах; гарах",ipa:"/wɪðˈdrɔː/",pos:"verb",example:"The supplier decided to withdraw its offer.",translation:"Нийлүүлэгч саналаа буцаан татахаар шийдсэн.",level:"B2"},
+{en:"acclaim",mn:"өндөр үнэлэх; магтаал",ipa:"/əˈkleɪm/",pos:"verb/noun",example:"The design received acclaim from industry experts.",translation:"Загвар салбарын мэргэжилтнүүдээс өндөр үнэлгээ авсан.",level:"C1"},
+{en:"deviation",mn:"хазайлт; зөрүү",ipa:"/ˌdiːviˈeɪʃn/",pos:"noun",example:"Any deviation from the standard must be recorded.",translation:"Стандартаас гарсан аливаа хазайлтыг бүртгэх ёстой.",level:"B2"},
+{en:"feasibility",mn:"хэрэгжих боломж; боломжийн үнэлгээ",ipa:"/ˌfiːzəˈbɪləti/",pos:"noun",example:"The feasibility study will be completed next week.",translation:"Төслийн хэрэгжих боломжийн судалгаа ирэх долоо хоногт дуусна.",level:"C1"},
+{en:"interim",mn:"түр зуурын; завсрын",ipa:"/ˈɪntərɪm/",pos:"adjective",example:"An interim report will be shared on Friday.",translation:"Завсрын тайланг баасан гарагт танилцуулна.",level:"C1"},
+{en:"liable",mn:"хариуцлага хүлээх; өртөмтгий",ipa:"/ˈlaɪəbl/",pos:"adjective",example:"The contractor may be liable for the damage.",translation:"Гүйцэтгэгч уг хохирлыг хариуцах үүрэгтэй байж болно.",level:"C1"},
+{en:"likewise",mn:"мөн адил; түүнчлэн",ipa:"/ˈlaɪkwaɪz/",pos:"adverb",example:"The second team achieved likewise strong results.",translation:"Хоёр дахь баг мөн адил сайн үр дүнд хүрсэн.",level:"B2"},
+{en:"preclude",mn:"боломжгүй болгох; урьдчилан сэргийлэх",ipa:"/prɪˈkluːd/",pos:"verb",example:"A lack of approval may preclude further testing.",translation:"Зөвшөөрөлгүй байх нь цаашдын туршилтыг боломжгүй болгож магадгүй.",level:"C1"},
+{en:"prolong",mn:"сунжруулах; уртасгах",ipa:"/prəˈlɒŋ/",pos:"verb",example:"Poor planning can prolong the repair process.",translation:"Муу төлөвлөлт засварын үйл явцыг сунжруулж болно.",level:"B2"},
+{en:"reassess",mn:"дахин үнэлэх",ipa:"/ˌriːəˈses/",pos:"verb",example:"We should reassess the risk after the equipment is moved.",translation:"Тоног төхөөрөмжийг шилжүүлсний дараа эрсдэлийг дахин үнэлэх хэрэгтэй.",level:"B2"},
+{en:"reciprocal",mn:"харилцан; хоёр талын",ipa:"/rɪˈsɪprəkl/",pos:"adjective",example:"The partnership is based on reciprocal benefits.",translation:"Түншлэл харилцан ашигтай байдалд үндэслэсэн.",level:"C1"},
+{en:"redundant",mn:"илүүдэл; шаардлагагүй",ipa:"/rɪˈdʌndənt/",pos:"adjective",example:"Remove redundant entries before publishing the list.",translation:"Жагсаалтыг нийтлэхээс өмнө илүүдэл бичлэгүүдийг устга.",level:"B2"},
+{en:"resilient",mn:"дасан зохицох чадвартай; тэсвэртэй",ipa:"/rɪˈzɪliənt/",pos:"adjective",example:"A resilient system can recover quickly after a failure.",translation:"Тэсвэртэй систем эвдрэлийн дараа хурдан сэргэж чадна.",level:"C1"},
+{en:"transient",mn:"түр зуурын; богино хугацааны",ipa:"/ˈtrænziənt/",pos:"adjective",example:"The sensor recorded a transient increase in temperature.",translation:"Мэдрэгч температур түр зуур нэмэгдсэнийг бүртгэсэн.",level:"C1"}
 ];
 
 export default function Vocabulary() {
