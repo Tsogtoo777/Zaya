@@ -561,7 +561,7 @@ const words: Entry[] = [
 {en:"predominant",mn:"давамгайлсан; зонхилох",ipa:"/prɪˈdɒmɪnənt/",pos:"adjective",example:"Human error was the predominant cause of the incident.",translation:"Хүний алдаа уг ослын зонхилох шалтгаан байсан.",level:"C1"},
 {en:"reiterate",mn:"дахин онцлон хэлэх; давтан мэдэгдэх",ipa:"/riˈɪtəreɪt/",pos:"verb",example:"The manager reiterated the importance of accurate records.",translation:"Менежер үнэн зөв бүртгэлийн ач холбогдлыг дахин онцолсон.",level:"C1"},
 {en:"adverse",mn:"сөрөг; таагүй",ipa:"/ˈædvɜːs/",pos:"adjective",example:"Adverse weather conditions delayed the delivery.",translation:"Цаг агаарын таагүй нөхцөл хүргэлтийг саатуулсан.",level:"B2"},
-{en:"consecutive",mn:"дараалсан; залгаа",ipa:"/kənˈsekjətɪv/",pos:"adjective",example:"The machine operated for three consecutive shifts.",translation:"Машин гурван ээлж дараалан ажилласан.",level:"B2"}
+{en:"conservative",mn:"болгоомжтой; уламжлалт үзэлтэй",ipa:"/kənˈsɜːvətɪv/",pos:"adjective",example:"The company adopted a conservative estimate for next year.",translation:"Компани ирэх жилийн болгоомжтой тооцоог сонгосон.",level:"B2"}
 ];
 
 export default function Vocabulary() {
