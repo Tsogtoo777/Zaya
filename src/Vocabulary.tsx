@@ -1360,15 +1360,7 @@ const words: Entry[] = [
 {en:"lithology",mn:"чулуулгийн судлал; литологи",ipa:"/lɪˈθɑːlədʒi/",pos:"noun",example:"The geologist recorded the lithology of each rock layer.",translation:"Геологич чулуулгийн үе бүрийн найрлага, бүтцийг тэмдэглэв.",level:"C1"},
 {en:"mitigation",mn:"бууруулах арга хэмжээ; сөрөг нөлөөг багасгах",ipa:"/ˌmɪtɪˈɡeɪʃən/",pos:"noun",example:"Dust suppression is one mitigation measure used at the mine.",translation:"Тоос дарах нь уурхайд ашигладаг сөрөг нөлөөг бууруулах арга хэмжээний нэг юм.",level:"B2"},
 {en:"overburden",mn:"хөрсний хучаас; илүүдэл ачаалал",ipa:"/ˈoʊvərˌbɜːrdən/",pos:"noun",example:"The excavator removed the overburden before mining the coal seam.",translation:"Экскаватор нүүрсний давхаргыг олборлохоос өмнө хучаас хөрсийг хуулжээ.",level:"C1"},
-];
-
-export default function Vocabulary() {
- const [query,setQuery] = useState("");
- const [level,setLevel] = useState("ALL");
- const [saved,setSaved] = useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem("zaya-bookmarks")||"[]")}catch{return[]}});
- const [expanded,setExpanded] = useState("");
- const filtered = useMemo(()=>words.filter(w=>(level==="ALL"||w.level===level)&&[w.en,w.mn,w.pos].some(v=>v.toLowerCase().includes(query.toLowerCase()))),[level,query]);
- const toggle = (word:string)=>setSaved(old=>{const next=old.includes(word)?old.filter(x=>x!==word):[...old,word,
+,
   {en:"activity",mn:"үйл ажиллагаа",ipa:"ækˈtɪvəti",pos:"noun",example:"The hotel offers outdoor activities.",translation:"Зочид буудал гадаа хийх үйл ажиллагаа санал болгодог.",level:"A2"},
   {en:"actor",mn:"жүжигчин",ipa:"ˈæktər",pos:"noun",example:"That actor is in a new film.",translation:"Тэр жүжигчин шинэ кинонд тоглосон.",level:"A2"},
   {en:"ad",mn:"зар сурталчилгаа",ipa:"æd",pos:"noun",example:"I saw an ad for a new phone.",translation:"Би шинэ утасны зар харсан.",level:"A2"},
@@ -1469,7 +1461,15 @@ export default function Vocabulary() {
   {en:"foggy",mn:"манантай",ipa:"ˈfɑːɡi",pos:"adjective",example:"It is foggy this morning.",translation:"Өнөө өглөө манантай байна.",level:"A2"},
   {en:"folder",mn:"хавтас",ipa:"ˈfoʊldər",pos:"noun",example:"Save the file in this folder.",translation:"Файлаа энэ хавтаст хадгалаарай.",level:"A2"},
   {en:"garage",mn:"гараж",ipa:"ɡəˈrɑːʒ",pos:"noun",example:"The car is in the garage.",translation:"Машин гаражид байна.",level:"A2"}
-];localStorage.setItem("zaya-bookmarks",JSON.stringify(next));return next;});
+];
+
+export default function Vocabulary() {
+ const [query,setQuery] = useState("");
+ const [level,setLevel] = useState("ALL");
+ const [saved,setSaved] = useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem("zaya-bookmarks")||"[]")}catch{return[]}});
+ const [expanded,setExpanded] = useState("");
+ const filtered = useMemo(()=>words.filter(w=>(level==="ALL"||w.level===level)&&[w.en,w.mn,w.pos].some(v=>v.toLowerCase().includes(query.toLowerCase()))),[level,query]);
+ const toggle = (word:string)=>setSaved(old=>{const next=old.includes(word)?old.filter(x=>x!==word):[...old,word];localStorage.setItem("zaya-bookmarks",JSON.stringify(next));return next;});
  const speak = (word:string)=>{if("speechSynthesis" in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(word);utterance.lang="en-US";speechSynthesis.speak(utterance);}};
  return <section>
   <div className="page-heading"><small>ҮГИЙН САН · {words.length} ҮГ</small><h1>Өдөр бүр шинэ үг</h1><p>Түвшнээр шүүж, хайж, дуртай үгээ хадгалаарай.</p></div>
