@@ -1459,7 +1459,7 @@ const words: Entry[] = [
 {en:"fog",mn:"манан",ipa:"/fɑːɡ/",pos:"noun",example:"Thick fog covered the road.",translation:"Өтгөн манан замыг бүрхсэн.",level:"A2"},
 {en:"foggy",mn:"манантай",ipa:"/ˈfɑːɡi/",pos:"adjective",example:"It is foggy this morning.",translation:"Өнөө өглөө манантай байна.",level:"A2"},
 {en:"folder",mn:"хавтас",ipa:"/ˈfoʊldər/",pos:"noun",example:"Save the file in this folder.",translation:"Файлаа энэ хавтаст хадгалаарай.",level:"A2"},
-{en:"garage",mn:"гараж",ipa:"/ɡəˈrɑːʒ/",pos:"noun",example:"The car is in the garage.",translation:"Машин гаражид байна.",level:"A2"}
+{en:"garage",mn:"гараж",ipa:"/ɡəˈrɑːʒ/",pos:"noun",example:"The car is in the garage.",translation:"Машин гаражид байна.",level:"A2"},
 {en:"hall",mn:"танхим; үүдний хэс",ipa:"/hɔːl/",pos:"noun",example:"The children waited in the school hall.",translation:"Хүүхдүүд сургуулийн танхимд хүлээж байв.",level:"A2"},
 {en:"handbag",mn:"гар цүнх",ipa:"/ˈhændbæɡ/",pos:"noun",example:"She keeps her keys in her handbag.",translation:"Тэр түлхүүрээ гар цүнхэндээ хийдэг.",level:"A2"},
 {en:"harbour",mn:"боомт",ipa:"/ˈhɑːrbər/",pos:"noun",example:"Fishing boats returned to the harbour at sunset.",translation:"Загас агнуурын завинууд нар жаргах үед боомтод буцаж ирэв.",level:"A2"},
