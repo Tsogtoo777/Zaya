@@ -48,7 +48,7 @@ const words: Entry[] = [
 {en:"plausible",mn:"үнэмшилтэй; боломжтой",ipa:"/ˈplɔːzəbl/",pos:"adjective",example:"That explanation sounds plausible.",translation:"Тэр тайлбар үнэмшилтэй сонсогдож байна.",level:"C1"},
 {en:"underlying",mn:"суурь; далд орших",ipa:"/ˌʌndəˈlaɪɪŋ/",pos:"adjective",example:"We must address the underlying cause.",translation:"Бид суурь шалтгааныг шийдэх ёстой.",level:"C1"},
 {en:"inevitable",mn:"зайлшгүй",ipa:"/ɪnˈevɪtəbl/",pos:"adjective",example:"Some changes are inevitable.",translation:"Зарим өөрчлөлт зайлшгүй.",level:"C1"},
-{en:"meticulous",mn:"нямбай; маш нарийн",ipa:"/məˈtɪkjələs/",pos:"adjective",example:"She is meticulous about details.",translation:"Тэр нарийн зүйлд маш нямбай ханддаг.",level:"C1"}
+{en:"meticulous",mn:"нямбай; маш нарийн",ipa:"/məˈtɪkjələs/",pos:"adjective",example:"She is meticulous about details.",translation:"Тэр нарийн зүйлд маш нямбай ханддаг.",level:"C1"},
 
 {en:"book",mn:"ном",ipa:"/bʊk/",pos:"noun",example:"I read a book every night.",translation:"Би орой бүр ном уншдаг.",level:"A1"},
 {en:"house",mn:"байшин; гэр",ipa:"/haʊs/",pos:"noun",example:"Their house is near the school.",translation:"Тэдний гэр сургуулийн ойролцоо байдаг.",level:"A1"},
@@ -99,7 +99,7 @@ const words: Entry[] = [
 {en:"inherent",mn:"төрөлх; салшгүй",ipa:"/ɪnˈhɪərənt/",pos:"adjective",example:"Every activity has inherent risks.",translation:"Үйл ажиллагаа бүрд салшгүй эрсдэл бий.",level:"C1"},
 {en:"notwithstanding",mn:"үл харгалзан; хэдий ч",ipa:"/ˌnɒtwɪðˈstændɪŋ/",pos:"preposition",example:"Notwithstanding the delay, we finished on time.",translation:"Саатал гарсан хэдий ч бид хугацаандаа дуусгасан.",level:"C1"},
 {en:"profound",mn:"гүн гүнзгий; үлэмж",ipa:"/prəˈfaʊnd/",pos:"adjective",example:"The experience had a profound impact.",translation:"Тэр туршлага гүн гүнзгий нөлөө үзүүлсэн.",level:"C1"},
-{en:"scrutinize",mn:"нарийвчлан шалгах",ipa:"/ˈskruːtənaɪz/",pos:"verb",example:"Auditors scrutinize financial records.",translation:"Аудиторууд санхүүгийн бүртгэлийг нарийвчлан шалгадаг.",level:"C1"}
+{en:"scrutinize",mn:"нарийвчлан шалгах",ipa:"/ˈskruːtənaɪz/",pos:"verb",example:"Auditors scrutinize financial records.",translation:"Аудиторууд санхүүгийн бүртгэлийг нарийвчлан шалгадаг.",level:"C1"},
 {en:"name",mn:"нэр",ipa:"/neɪm/",pos:"noun",example:"What is your name?",translation:"Чамайг хэн гэдэг вэ?",level:"A1"},
 {en:"city",mn:"хот",ipa:"/ˈsɪti/",pos:"noun",example:"This city is very busy.",translation:"Энэ хот маш хөл хөдөлгөөнтэй.",level:"A1"},
 {en:"school",mn:"сургууль",ipa:"/skuːl/",pos:"noun",example:"My school is near my home.",translation:"Миний сургууль гэрийн ойролцоо байдаг.",level:"A1"},
