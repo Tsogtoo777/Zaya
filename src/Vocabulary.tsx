@@ -2078,99 +2078,99 @@ const words: Entry[] = [
 {en:"turn",mn:"эргэх; ээлж",ipa:"/tɜːrn/",pos:"verb",example:"Turn right at the next street.",translation:"Дараагийн гудамжаар баруун эргээрэй.",level:"A2"},
 {en:"twice",mn:"хоёр удаа",ipa:"/twaɪs/",pos:"adverb",example:"I brush my teeth twice a day.",translation:"Би өдөрт хоёр удаа шүдээ угаадаг.",level:"A2"},
 {en:"type",mn:"төрөл; шивэх",ipa:"/taɪp/",pos:"noun",example:"What type of music do you like?",translation:"Чи ямар төрлийн хөгжимд дуртай вэ?",level:"A2"},
-{en:"umbrella",mn:"шүхэр",ipa:"/ʌmˈbrelə/",pos:"noun",example:"Take an umbrella because it may rain this afternoon.",translation:"Өнөөдөр үдээс хойш бороо орж магадгүй тул шүхэр аваарай.",level:"A2"}
-{en:"uncle",mn:"авга ах; нагац ах",ipa:"/ˈʌŋkəl/",pos:"noun",example:"My uncle lives in a small town near the sea.",translation:"Миний авга ах далайн ойролцоох жижиг хотод амьдардаг.",level:"A2"}
-{en:"under",mn:"доор; дор",ipa:"/ˈʌndər/",pos:"preposition",example:"The shoes are under the bed.",translation:"Гутал орны доор байна.",level:"A2"}
-{en:"underground",mn:"метро; газар доорх",ipa:"/ˌʌndərˈɡraʊnd/",pos:"noun",example:"We travelled across the city by underground.",translation:"Бид хотоор метрогоор явсан.",level:"A2"}
-{en:"understand",mn:"ойлгох",ipa:"/ˌʌndərˈstænd/",pos:"verb",example:"I understand the instructions now.",translation:"Би одоо зааврыг ойлгож байна.",level:"A2"}
-{en:"unfortunately",mn:"харамсалтай нь",ipa:"/ʌnˈfɔːrtʃənətli/",pos:"adverb",example:"Unfortunately, the last bus has already left.",translation:"Харамсалтай нь сүүлийн автобус аль хэдийн явчихсан.",level:"A2"}
-{en:"unhappy",mn:"аз жаргалгүй; сэтгэл дундуур",ipa:"/ʌnˈhæpi/",pos:"adjective",example:"He was unhappy with the hotel room.",translation:"Тэр зочид буудлын өрөөнд сэтгэл дундуур байв.",level:"A2"}
-{en:"uniform",mn:"дүрэмт хувцас",ipa:"/ˈjuːnɪfɔːrm/",pos:"noun",example:"Students must wear a uniform at this school.",translation:"Энэ сургуульд сурагчид дүрэмт хувцас өмсөх ёстой.",level:"A2"}
-{en:"university",mn:"их сургууль",ipa:"/ˌjuːnɪˈvɜːrsəti/",pos:"noun",example:"My sister studies medicine at university.",translation:"Миний эгч их сургуульд анагаах ухаан судалдаг.",level:"A2"}
-{en:"until",mn:"хүртэл",ipa:"/ənˈtɪl/",pos:"preposition",example:"The shop is open until nine o’clock.",translation:"Дэлгүүр есөн цаг хүртэл ажиллана.",level:"A2"}
-{en:"unusual",mn:"ер бусын; ховор",ipa:"/ʌnˈjuːʒuəl/",pos:"adjective",example:"It is unusual to see snow here in April.",translation:"Энд дөрөвдүгээр сард цас орох нь ер бусын.",level:"A2"}
-{en:"up",mn:"дээш; дээр",ipa:"/ʌp/",pos:"adverb",example:"Please look up at the screen.",translation:"Дэлгэц рүү дээш хараарай.",level:"A2"}
-{en:"upload",mn:"байршуулах; цахимд оруулах",ipa:"/ˌʌpˈloʊd/",pos:"verb",example:"Please upload your homework before Friday.",translation:"Баасан гарагаас өмнө гэрийн даалгавраа байршуулна уу.",level:"A2"}
-{en:"upset",mn:"сэтгэлээр унасан; гонсойсон",ipa:"/ʌpˈset/",pos:"adjective",example:"She felt upset when she lost her phone.",translation:"Тэр утсаа алдаад сэтгэлээр унасан.",level:"A2"}
-{en:"upstairs",mn:"дээд давхарт; дээшээ",ipa:"/ˌʌpˈsterz/",pos:"adverb",example:"Your bedroom is upstairs.",translation:"Таны унтлагын өрөө дээд давхарт байгаа.",level:"A2"}
-{en:"us",mn:"биднийг; бидэнд",ipa:"/ʌs/",pos:"pronoun",example:"Can you help us with these bags?",translation:"Эдгээр цүнхийг зөөхөд бидэнд тусалж чадах уу?",level:"A2"}
-{en:"use",mn:"ашиглах; хэрэглэх",ipa:"/juːz/",pos:"verb",example:"You can use my computer this evening.",translation:"Өнөө орой миний компьютерыг ашиглаж болно.",level:"A2"}
-{en:"usual",mn:"ердийн; хэвийн",ipa:"/ˈjuːʒuəl/",pos:"adjective",example:"We met at our usual place.",translation:"Бид ердийн уулздаг газраа уулзсан.",level:"A2"}
-{en:"variety",mn:"төрөл зүйл; олон янз байдал",ipa:"/vəˈraɪəti/",pos:"noun",example:"The shop sells a variety of fresh fruit.",translation:"Тус дэлгүүр олон төрлийн шинэ жимс зардаг.",level:"A2"}
-{en:"various",mn:"төрөл бүрийн",ipa:"/ˈveriəs/",pos:"adjective",example:"We discussed various ways to save money.",translation:"Бид мөнгө хэмнэх янз бүрийн аргыг ярилцсан.",level:"A2"}
-{en:"vegetable",mn:"хүнсний ногоо",ipa:"/ˈvedʒtəbəl/",pos:"noun",example:"You should eat vegetables every day.",translation:"Та өдөр бүр хүнсний ногоо идэх хэрэгтэй.",level:"A2"}
-{en:"very",mn:"маш; тун",ipa:"/ˈveri/",pos:"adverb",example:"The water is very cold today.",translation:"Өнөөдөр ус маш хүйтэн байна.",level:"A2"}
-{en:"video",mn:"видео бичлэг",ipa:"/ˈvɪdioʊ/",pos:"noun",example:"We watched a video about wild animals.",translation:"Бид зэрлэг амьтдын тухай видео үзсэн.",level:"A2"}
-{en:"video game",mn:"видео тоглоом",ipa:"/ˈvɪdioʊ ɡeɪm/",pos:"noun",example:"My brother plays a video game after school.",translation:"Миний дүү хичээлийн дараа видео тоглоом тоглодог.",level:"A2"}
-{en:"view",mn:"үзэмж; харагдах байдал",ipa:"/vjuː/",pos:"noun",example:"The view from the hotel window was beautiful.",translation:"Зочид буудлын цонхоор харагдах үзэмж сайхан байв.",level:"A2"}
-{en:"village",mn:"тосгон; суурин",ipa:"/ˈvɪlɪdʒ/",pos:"noun",example:"My grandparents live in a quiet village.",translation:"Миний өвөө эмээ нам гүм тосгонд амьдардаг.",level:"A2"}
-{en:"violin",mn:"хийл",ipa:"/ˌvaɪəˈlɪn/",pos:"noun",example:"She practises the violin every evening.",translation:"Тэр орой бүр хийл давтдаг.",level:"A2"}
-{en:"visit",mn:"зочлох; айлчлах",ipa:"/ˈvɪzɪt/",pos:"verb",example:"We plan to visit our friends on Sunday.",translation:"Бид ням гарагт найзууд дээрээ очихоор төлөвлөж байна.",level:"A2"}
-{en:"visitor",mn:"зочин; жуулчин",ipa:"/ˈvɪzɪtər/",pos:"noun",example:"Every visitor must show a ticket at the entrance.",translation:"Зочин бүр үүдэнд тасалбараа үзүүлэх ёстой.",level:"A2"}
-{en:"vocabulary",mn:"үгсийн сан",ipa:"/vəˈkæbjəleri/",pos:"noun",example:"I write new vocabulary in a notebook.",translation:"Би шинэ үгсээ дэвтэрт бичдэг.",level:"A2"}
-{en:"volleyball",mn:"волейбол",ipa:"/ˈvɑːlibɔːl/",pos:"noun",example:"We play volleyball at the sports centre.",translation:"Бид спортын төвд волейбол тоглодог.",level:"A2"}
-{en:"waiter",mn:"зөөгч эрэгтэй",ipa:"/ˈweɪtər/",pos:"noun",example:"The waiter brought us the menu.",translation:"Зөөгч бидэнд хоолны цэс авчирсан.",level:"A2"}
-{en:"waitress",mn:"зөөгч эмэгтэй",ipa:"/ˈweɪtrəs/",pos:"noun",example:"The waitress was friendly and helpful.",translation:"Зөөгч эмэгтэй найрсаг, тусархуу байв.",level:"A2"}
-{en:"wake",mn:"сэрэх; сэрээх",ipa:"/weɪk/",pos:"verb",example:"I wake at seven every morning.",translation:"Би өглөө бүр долоон цагт сэрдэг.",level:"A2"}
-{en:"wake up",mn:"сэрэх; сэрээх",ipa:"/weɪk ʌp/",pos:"verb",example:"Please wake me up at six tomorrow.",translation:"Маргааш намайг зургаан цагт сэрээгээрэй.",level:"A2"}
-{en:"walk",mn:"алхах; алхалт",ipa:"/wɔːk/",pos:"verb",example:"We walk to school when the weather is good.",translation:"Цаг агаар сайхан үед бид сургууль руугаа алхдаг.",level:"A2"}
-{en:"walking",mn:"алхалт",ipa:"/ˈwɔːkɪŋ/",pos:"noun",example:"Walking is a good way to stay healthy.",translation:"Алхах нь эрүүл байхын сайн арга юм.",level:"A2"}
-{en:"wall",mn:"хана",ipa:"/wɔːl/",pos:"noun",example:"There is a clock on the wall.",translation:"Ханан дээр цаг байна.",level:"A2"}
-{en:"wallet",mn:"түрийвч",ipa:"/ˈwɑːlɪt/",pos:"noun",example:"He keeps his bus card in his wallet.",translation:"Тэр автобусны картаа түрийвчиндээ хийдэг.",level:"A2"}
-{en:"want",mn:"хүсэх",ipa:"/wɑːnt/",pos:"verb",example:"I want to learn another language.",translation:"Би өөр хэл сурахыг хүсэж байна.",level:"A2"}
-{en:"wardrobe",mn:"хувцасны шүүгээ",ipa:"/ˈwɔːrdroʊb/",pos:"noun",example:"Her coats are in the wardrobe.",translation:"Түүний пальто хувцасны шүүгээнд байна.",level:"A2"}
-{en:"warm",mn:"дулаан",ipa:"/wɔːrm/",pos:"adjective",example:"It is warm enough to eat outside today.",translation:"Өнөөдөр гадаа хооллоход хангалттай дулаан байна.",level:"A2"}
-{en:"wash",mn:"угаах",ipa:"/wɑːʃ/",pos:"verb",example:"Please wash your hands before dinner.",translation:"Оройн хоолны өмнө гараа угаана уу.",level:"A2"}
-{en:"washing machine",mn:"угаалгын машин",ipa:"/ˈwɑːʃɪŋ məˌʃiːn/",pos:"noun",example:"The washing machine is in the kitchen.",translation:"Угаалгын машин гал тогоонд байна.",level:"A2"}
-{en:"washing-up",mn:"аяга таваг угаах ажил",ipa:"/ˌwɑːʃɪŋ ˈʌp/",pos:"noun",example:"I usually do the washing-up after dinner.",translation:"Би ихэвчлэн оройн хоолны дараа аяга таваг угаадаг.",level:"A2"}
-{en:"wash up",mn:"аяга таваг угаах",ipa:"/wɑːʃ ʌp/",pos:"verb",example:"We wash up together after lunch.",translation:"Бид өдрийн хоолны дараа хамтдаа аяга тавгаа угаадаг.",level:"A2"}
-{en:"watch",mn:"үзэх; бугуйн цаг",ipa:"/wɑːtʃ/",pos:"verb",example:"We watch the news every evening.",translation:"Бид орой бүр мэдээ үздэг.",level:"A2"}
-{en:"way",mn:"арга; зам",ipa:"/weɪ/",pos:"noun",example:"Is there another way to get to the station?",translation:"Өртөө хүрэх өөр зам бий юу?",level:"A2"}
-{en:"we",mn:"бид",ipa:"/wiː/",pos:"pronoun",example:"We are learning English together.",translation:"Бид хамтдаа англи хэл сурч байна.",level:"A2"}
-{en:"wear",mn:"өмсөх; зүүх",ipa:"/wer/",pos:"verb",example:"You should wear a coat outside.",translation:"Та гадаа пальто өмсөх хэрэгтэй.",level:"A2"}
-{en:"web",mn:"вэб; цахим сүлжээ",ipa:"/web/",pos:"noun",example:"I found the information on the web.",translation:"Би мэдээллийг вэбээс олсон.",level:"A2"}
-{en:"web page",mn:"вэб хуудас",ipa:"/ˈweb peɪdʒ/",pos:"noun",example:"This web page has useful information.",translation:"Энэ вэб хуудсанд хэрэгтэй мэдээлэл байна.",level:"A2"}
-{en:"website",mn:"вэбсайт; цахим хуудас",ipa:"/ˈwebsaɪt/",pos:"noun",example:"You can book a room on the hotel website.",translation:"Та зочид буудлын вэбсайтаар өрөө захиалж болно.",level:"A2"}
-{en:"weekday",mn:"ажлын өдөр",ipa:"/ˈwiːkdeɪ/",pos:"noun",example:"The library is open every weekday.",translation:"Номын сан ажлын өдөр бүр нээлттэй.",level:"A2"}
-{en:"weekly",mn:"долоо хоног тутмын; долоо хоног бүр",ipa:"/ˈwiːkli/",pos:"adjective",example:"We have a weekly English lesson.",translation:"Бид долоо хоног бүр англи хэлний хичээлтэй.",level:"A2"}
-{en:"welcome",mn:"тавтай морил; урьж байна",ipa:"/ˈwelkəm/",pos:"adjective",example:"You are welcome to join our class.",translation:"Та манай ангид нэгдэхэд тавтай морил.",level:"A2"}
-{en:"well known",mn:"алдартай; олонд танигдсан",ipa:"/ˌwel ˈnoʊn/",pos:"adjective",example:"The city is well known for its old buildings.",translation:"Энэ хот хуучны барилгуудаараа алдартай.",level:"A2"}
-{en:"west",mn:"баруун; баруун зүг",ipa:"/west/",pos:"noun",example:"The sun sets in the west.",translation:"Нар баруун зүгт жаргадаг.",level:"A2"}
-{en:"wet",mn:"нойтон; чийгтэй",ipa:"/wet/",pos:"adjective",example:"My shoes got wet in the rain.",translation:"Бороонд миний гутал норсон.",level:"A2"}
-{en:"whale",mn:"халим",ipa:"/weɪl/",pos:"noun",example:"We saw a whale during the boat trip.",translation:"Бид завиар аялж байхдаа халим харсан.",level:"A2"}
-{en:"wheel",mn:"дугуй; хүрд",ipa:"/wiːl/",pos:"noun",example:"One wheel on my bicycle is broken.",translation:"Миний дугуйн нэг дугуй эвдэрсэн.",level:"A2"}
-{en:"while",mn:"үед; зуур",ipa:"/waɪl/",pos:"conjunction",example:"Please wait here while I get the tickets.",translation:"Би тасалбар авах зуур энд хүлээнэ үү.",level:"A2"}
-{en:"whole",mn:"бүхэл; бүтэн",ipa:"/hoʊl/",pos:"adjective",example:"She ate the whole apple.",translation:"Тэр алимыг бүтнээр нь идсэн.",level:"A2"}
-{en:"whose",mn:"хэнний; хэний",ipa:"/huːz/",pos:"pronoun",example:"Whose bag is this?",translation:"Энэ хэний цүнх вэ?",level:"A2"}
-{en:"wide",mn:"өргөн",ipa:"/waɪd/",pos:"adjective",example:"The river is very wide here.",translation:"Энд гол маш өргөн.",level:"A2"}
-{en:"wifi",mn:"утасгүй интернет",ipa:"/ˈwaɪfaɪ/",pos:"noun",example:"Does this café have free wifi?",translation:"Энэ кафед үнэгүй wifi байдаг уу?",level:"A2"}
-{en:"wildlife",mn:"зэрлэг амьтан, ургамлын аймаг",ipa:"/ˈwaɪldlaɪf/",pos:"noun",example:"The park is famous for its wildlife.",translation:"Тус цэцэрлэгт хүрээлэн зэрлэг амьтдаараа алдартай.",level:"A2"}
-{en:"windsurfing",mn:"салхин серфинг",ipa:"/ˈwɪndsɜːrfɪŋ/",pos:"noun",example:"We tried windsurfing on our holiday.",translation:"Бид амралтаараа салхин серфинг туршиж үзсэн.",level:"A2"}
-{en:"windy",mn:"салхитай",ipa:"/ˈwɪndi/",pos:"adjective",example:"It is too windy to go sailing today.",translation:"Өнөөдөр дарвуулт завиар явахад хэтэрхий салхитай байна.",level:"A2"}
-{en:"wing",mn:"далавч",ipa:"/wɪŋ/",pos:"noun",example:"The bird hurt its wing.",translation:"Шувуу далавчаа гэмтээсэн.",level:"A2"}
-{en:"winner",mn:"ялагч",ipa:"/ˈwɪnər/",pos:"noun",example:"The winner received a small prize.",translation:"Ялагч жижиг шагнал авсан.",level:"A2"}
-{en:"wish",mn:"хүсэл; хүсэх",ipa:"/wɪʃ/",pos:"noun",example:"I have one wish for my birthday.",translation:"Надад төрсөн өдрөөрөө хүсэх нэг зүйл байна.",level:"A2"}
-{en:"without",mn:"-гүй; үгүйгээр",ipa:"/wɪˈðaʊt/",pos:"preposition",example:"I cannot cook without a knife.",translation:"Би хутгагүйгээр хоол хийж чадахгүй.",level:"A2"}
-{en:"wooden",mn:"модон",ipa:"/ˈwʊdən/",pos:"adjective",example:"They sat at a wooden table.",translation:"Тэд модон ширээний ард суув.",level:"A2"}
-{en:"wool",mn:"ноос",ipa:"/wʊl/",pos:"noun",example:"This sweater is made of wool.",translation:"Энэ цамц ноосоор хийгдсэн.",level:"A2"}
-{en:"work out",mn:"дасгал хийх",ipa:"/wɜːrk aʊt/",pos:"verb",example:"I work out at the gym twice a week.",translation:"Би долоо хоногт хоёр удаа фитнесст дасгал хийдэг.",level:"A2"}
-{en:"worker",mn:"ажилчин; ажилтан",ipa:"/ˈwɜːrkər/",pos:"noun",example:"Every worker must wear a safety helmet.",translation:"Ажилтан бүр хамгаалалтын малгай өмсөх ёстой.",level:"A2"}
-{en:"working hours",mn:"ажлын цаг",ipa:"/ˈwɜːrkɪŋ ˌaʊərz/",pos:"noun",example:"Please check the shop’s working hours online.",translation:"Дэлгүүрийн ажлын цагийг цахимаар шалгана уу.",level:"A2"}
-{en:"worried",mn:"санаа зовсон",ipa:"/ˈwɜːrid/",pos:"adjective",example:"My parents were worried about the storm.",translation:"Аав ээж маань шуурганы талаар санаа зовж байв.",level:"A2"}
-{en:"worry",mn:"санаа зовох",ipa:"/ˈwɜːri/",pos:"verb",example:"Do not worry about the small mistake.",translation:"Жижиг алдааны талаар санаа зовох хэрэггүй.",level:"A2"}
-{en:"worse",mn:"илүү муу; дор",ipa:"/wɜːrs/",pos:"adjective",example:"The weather is worse today than yesterday.",translation:"Өнөөдрийн цаг агаар өчигдрөөс муу байна.",level:"A2"}
-{en:"worst",mn:"хамгийн муу",ipa:"/wɜːrst/",pos:"adjective",example:"That was the worst meal I have ever had.",translation:"Тэр миний идэж байсан хамгийн муу хоол байлаа.",level:"A2"}
-{en:"wow",mn:"хөөх; гайхалтай",ipa:"/waʊ/",pos:"interjection",example:"Wow, your new bike looks great!",translation:"Хөөх, шинэ дугуй чинь үнэхээр гоё харагдаж байна!",level:"A2"}
-{en:"write down",mn:"тэмдэглэж бичих",ipa:"/raɪt daʊn/",pos:"verb",example:"Please write down the new words.",translation:"Шинэ үгсийг тэмдэглэж бичнэ үү.",level:"A2"}
-{en:"writer",mn:"зохиолч; бичээч",ipa:"/ˈraɪtər/",pos:"noun",example:"The writer is working on a new book.",translation:"Зохиолч шинэ ном дээр ажиллаж байна.",level:"A2"}
-{en:"writing",mn:"бичих; бичвэр",ipa:"/ˈraɪtɪŋ/",pos:"noun",example:"Her writing is easy to read.",translation:"Түүний бичвэр уншихад хялбар.",level:"A2"}
-{en:"Yeah!",mn:"тийм ээ; за",ipa:"/jæ/",pos:"interjection",example:"Yeah! We won the game!",translation:"Тийм ээ! Бид тоглолтод яллаа!",level:"A2"}
-{en:"yesterday",mn:"өчигдөр",ipa:"/ˈjestərdeɪ/",pos:"adverb",example:"I saw him yesterday at the market.",translation:"Би түүнийг өчигдөр зах дээр харсан.",level:"A2"}
-{en:"yet",mn:"хараахан; аль хэдийн",ipa:"/jet/",pos:"adverb",example:"Have you finished your homework yet?",translation:"Чи гэрийн даалгавраа хараахан дуусгаагүй юу?",level:"A2"}
-{en:"yoghurt",mn:"тараг",ipa:"/ˈjoʊɡərt/",pos:"noun",example:"I usually eat yoghurt for breakfast.",translation:"Би ихэвчлэн өглөөний цайндаа тараг иддэг.",level:"A2"}
-{en:"zebra",mn:"тахө",ipa:"/ˈziːbrə/",pos:"noun",example:"We saw a zebra at the zoo.",translation:"Бид амьтны хүрээлэнд тахө харсан.",level:"A2"}
-{en:"zero",mn:"тэг; 0",ipa:"/ˈzɪroʊ/",pos:"noun",example:"The temperature fell to zero last night.",translation:"Өнгөрсөн шөнө агаарын температур тэг хэм хүртэл буурсан.",level:"A2"}
-{en:"zoo",mn:"амьтны хүрээлэн",ipa:"/zuː/",pos:"noun",example:"The children enjoyed their visit to the zoo.",translation:"Хүүхдүүд амьтны хүрээлэнд очихдоо баяртай байв.",level:"A2"}
+{en:"umbrella",mn:"шүхэр",ipa:"/ʌmˈbrelə/",pos:"noun",example:"Take an umbrella because it may rain this afternoon.",translation:"Өнөөдөр үдээс хойш бороо орж магадгүй тул шүхэр аваарай.",level:"A2"},
+{en:"uncle",mn:"авга ах; нагац ах",ipa:"/ˈʌŋkəl/",pos:"noun",example:"My uncle lives in a small town near the sea.",translation:"Миний авга ах далайн ойролцоох жижиг хотод амьдардаг.",level:"A2"},
+{en:"under",mn:"доор; дор",ipa:"/ˈʌndər/",pos:"preposition",example:"The shoes are under the bed.",translation:"Гутал орны доор байна.",level:"A2"},
+{en:"underground",mn:"метро; газар доорх",ipa:"/ˌʌndərˈɡraʊnd/",pos:"noun",example:"We travelled across the city by underground.",translation:"Бид хотоор метрогоор явсан.",level:"A2"},
+{en:"understand",mn:"ойлгох",ipa:"/ˌʌndərˈstænd/",pos:"verb",example:"I understand the instructions now.",translation:"Би одоо зааврыг ойлгож байна.",level:"A2"},
+{en:"unfortunately",mn:"харамсалтай нь",ipa:"/ʌnˈfɔːrtʃənətli/",pos:"adverb",example:"Unfortunately, the last bus has already left.",translation:"Харамсалтай нь сүүлийн автобус аль хэдийн явчихсан.",level:"A2"},
+{en:"unhappy",mn:"аз жаргалгүй; сэтгэл дундуур",ipa:"/ʌnˈhæpi/",pos:"adjective",example:"He was unhappy with the hotel room.",translation:"Тэр зочид буудлын өрөөнд сэтгэл дундуур байв.",level:"A2"},
+{en:"uniform",mn:"дүрэмт хувцас",ipa:"/ˈjuːnɪfɔːrm/",pos:"noun",example:"Students must wear a uniform at this school.",translation:"Энэ сургуульд сурагчид дүрэмт хувцас өмсөх ёстой.",level:"A2"},
+{en:"university",mn:"их сургууль",ipa:"/ˌjuːnɪˈvɜːrsəti/",pos:"noun",example:"My sister studies medicine at university.",translation:"Миний эгч их сургуульд анагаах ухаан судалдаг.",level:"A2"},
+{en:"until",mn:"хүртэл",ipa:"/ənˈtɪl/",pos:"preposition",example:"The shop is open until nine o’clock.",translation:"Дэлгүүр есөн цаг хүртэл ажиллана.",level:"A2"},
+{en:"unusual",mn:"ер бусын; ховор",ipa:"/ʌnˈjuːʒuəl/",pos:"adjective",example:"It is unusual to see snow here in April.",translation:"Энд дөрөвдүгээр сард цас орох нь ер бусын.",level:"A2"},
+{en:"up",mn:"дээш; дээр",ipa:"/ʌp/",pos:"adverb",example:"Please look up at the screen.",translation:"Дэлгэц рүү дээш хараарай.",level:"A2"},
+{en:"upload",mn:"байршуулах; цахимд оруулах",ipa:"/ˌʌpˈloʊd/",pos:"verb",example:"Please upload your homework before Friday.",translation:"Баасан гарагаас өмнө гэрийн даалгавраа байршуулна уу.",level:"A2"},
+{en:"upset",mn:"сэтгэлээр унасан; гонсойсон",ipa:"/ʌpˈset/",pos:"adjective",example:"She felt upset when she lost her phone.",translation:"Тэр утсаа алдаад сэтгэлээр унасан.",level:"A2"},
+{en:"upstairs",mn:"дээд давхарт; дээшээ",ipa:"/ˌʌpˈsterz/",pos:"adverb",example:"Your bedroom is upstairs.",translation:"Таны унтлагын өрөө дээд давхарт байгаа.",level:"A2"},
+{en:"us",mn:"биднийг; бидэнд",ipa:"/ʌs/",pos:"pronoun",example:"Can you help us with these bags?",translation:"Эдгээр цүнхийг зөөхөд бидэнд тусалж чадах уу?",level:"A2"},
+{en:"use",mn:"ашиглах; хэрэглэх",ipa:"/juːz/",pos:"verb",example:"You can use my computer this evening.",translation:"Өнөө орой миний компьютерыг ашиглаж болно.",level:"A2"},
+{en:"usual",mn:"ердийн; хэвийн",ipa:"/ˈjuːʒuəl/",pos:"adjective",example:"We met at our usual place.",translation:"Бид ердийн уулздаг газраа уулзсан.",level:"A2"},
+{en:"variety",mn:"төрөл зүйл; олон янз байдал",ipa:"/vəˈraɪəti/",pos:"noun",example:"The shop sells a variety of fresh fruit.",translation:"Тус дэлгүүр олон төрлийн шинэ жимс зардаг.",level:"A2"},
+{en:"various",mn:"төрөл бүрийн",ipa:"/ˈveriəs/",pos:"adjective",example:"We discussed various ways to save money.",translation:"Бид мөнгө хэмнэх янз бүрийн аргыг ярилцсан.",level:"A2"},
+{en:"vegetable",mn:"хүнсний ногоо",ipa:"/ˈvedʒtəbəl/",pos:"noun",example:"You should eat vegetables every day.",translation:"Та өдөр бүр хүнсний ногоо идэх хэрэгтэй.",level:"A2"},
+{en:"very",mn:"маш; тун",ipa:"/ˈveri/",pos:"adverb",example:"The water is very cold today.",translation:"Өнөөдөр ус маш хүйтэн байна.",level:"A2"},
+{en:"video",mn:"видео бичлэг",ipa:"/ˈvɪdioʊ/",pos:"noun",example:"We watched a video about wild animals.",translation:"Бид зэрлэг амьтдын тухай видео үзсэн.",level:"A2"},
+{en:"video game",mn:"видео тоглоом",ipa:"/ˈvɪdioʊ ɡeɪm/",pos:"noun",example:"My brother plays a video game after school.",translation:"Миний дүү хичээлийн дараа видео тоглоом тоглодог.",level:"A2"},
+{en:"view",mn:"үзэмж; харагдах байдал",ipa:"/vjuː/",pos:"noun",example:"The view from the hotel window was beautiful.",translation:"Зочид буудлын цонхоор харагдах үзэмж сайхан байв.",level:"A2"},
+{en:"village",mn:"тосгон; суурин",ipa:"/ˈvɪlɪdʒ/",pos:"noun",example:"My grandparents live in a quiet village.",translation:"Миний өвөө эмээ нам гүм тосгонд амьдардаг.",level:"A2"},
+{en:"violin",mn:"хийл",ipa:"/ˌvaɪəˈlɪn/",pos:"noun",example:"She practises the violin every evening.",translation:"Тэр орой бүр хийл давтдаг.",level:"A2"},
+{en:"visit",mn:"зочлох; айлчлах",ipa:"/ˈvɪzɪt/",pos:"verb",example:"We plan to visit our friends on Sunday.",translation:"Бид ням гарагт найзууд дээрээ очихоор төлөвлөж байна.",level:"A2"},
+{en:"visitor",mn:"зочин; жуулчин",ipa:"/ˈvɪzɪtər/",pos:"noun",example:"Every visitor must show a ticket at the entrance.",translation:"Зочин бүр үүдэнд тасалбараа үзүүлэх ёстой.",level:"A2"},
+{en:"vocabulary",mn:"үгсийн сан",ipa:"/vəˈkæbjəleri/",pos:"noun",example:"I write new vocabulary in a notebook.",translation:"Би шинэ үгсээ дэвтэрт бичдэг.",level:"A2"},
+{en:"volleyball",mn:"волейбол",ipa:"/ˈvɑːlibɔːl/",pos:"noun",example:"We play volleyball at the sports centre.",translation:"Бид спортын төвд волейбол тоглодог.",level:"A2"},
+{en:"waiter",mn:"зөөгч эрэгтэй",ipa:"/ˈweɪtər/",pos:"noun",example:"The waiter brought us the menu.",translation:"Зөөгч бидэнд хоолны цэс авчирсан.",level:"A2"},
+{en:"waitress",mn:"зөөгч эмэгтэй",ipa:"/ˈweɪtrəs/",pos:"noun",example:"The waitress was friendly and helpful.",translation:"Зөөгч эмэгтэй найрсаг, тусархуу байв.",level:"A2"},
+{en:"wake",mn:"сэрэх; сэрээх",ipa:"/weɪk/",pos:"verb",example:"I wake at seven every morning.",translation:"Би өглөө бүр долоон цагт сэрдэг.",level:"A2"},
+{en:"wake up",mn:"сэрэх; сэрээх",ipa:"/weɪk ʌp/",pos:"verb",example:"Please wake me up at six tomorrow.",translation:"Маргааш намайг зургаан цагт сэрээгээрэй.",level:"A2"},
+{en:"walk",mn:"алхах; алхалт",ipa:"/wɔːk/",pos:"verb",example:"We walk to school when the weather is good.",translation:"Цаг агаар сайхан үед бид сургууль руугаа алхдаг.",level:"A2"},
+{en:"walking",mn:"алхалт",ipa:"/ˈwɔːkɪŋ/",pos:"noun",example:"Walking is a good way to stay healthy.",translation:"Алхах нь эрүүл байхын сайн арга юм.",level:"A2"},
+{en:"wall",mn:"хана",ipa:"/wɔːl/",pos:"noun",example:"There is a clock on the wall.",translation:"Ханан дээр цаг байна.",level:"A2"},
+{en:"wallet",mn:"түрийвч",ipa:"/ˈwɑːlɪt/",pos:"noun",example:"He keeps his bus card in his wallet.",translation:"Тэр автобусны картаа түрийвчиндээ хийдэг.",level:"A2"},
+{en:"want",mn:"хүсэх",ipa:"/wɑːnt/",pos:"verb",example:"I want to learn another language.",translation:"Би өөр хэл сурахыг хүсэж байна.",level:"A2"},
+{en:"wardrobe",mn:"хувцасны шүүгээ",ipa:"/ˈwɔːrdroʊb/",pos:"noun",example:"Her coats are in the wardrobe.",translation:"Түүний пальто хувцасны шүүгээнд байна.",level:"A2"},
+{en:"warm",mn:"дулаан",ipa:"/wɔːrm/",pos:"adjective",example:"It is warm enough to eat outside today.",translation:"Өнөөдөр гадаа хооллоход хангалттай дулаан байна.",level:"A2"},
+{en:"wash",mn:"угаах",ipa:"/wɑːʃ/",pos:"verb",example:"Please wash your hands before dinner.",translation:"Оройн хоолны өмнө гараа угаана уу.",level:"A2"},
+{en:"washing machine",mn:"угаалгын машин",ipa:"/ˈwɑːʃɪŋ məˌʃiːn/",pos:"noun",example:"The washing machine is in the kitchen.",translation:"Угаалгын машин гал тогоонд байна.",level:"A2"},
+{en:"washing-up",mn:"аяга таваг угаах ажил",ipa:"/ˌwɑːʃɪŋ ˈʌp/",pos:"noun",example:"I usually do the washing-up after dinner.",translation:"Би ихэвчлэн оройн хоолны дараа аяга таваг угаадаг.",level:"A2"},
+{en:"wash up",mn:"аяга таваг угаах",ipa:"/wɑːʃ ʌp/",pos:"verb",example:"We wash up together after lunch.",translation:"Бид өдрийн хоолны дараа хамтдаа аяга тавгаа угаадаг.",level:"A2"},
+{en:"watch",mn:"үзэх; бугуйн цаг",ipa:"/wɑːtʃ/",pos:"verb",example:"We watch the news every evening.",translation:"Бид орой бүр мэдээ үздэг.",level:"A2"},
+{en:"way",mn:"арга; зам",ipa:"/weɪ/",pos:"noun",example:"Is there another way to get to the station?",translation:"Өртөө хүрэх өөр зам бий юу?",level:"A2"},
+{en:"we",mn:"бид",ipa:"/wiː/",pos:"pronoun",example:"We are learning English together.",translation:"Бид хамтдаа англи хэл сурч байна.",level:"A2"},
+{en:"wear",mn:"өмсөх; зүүх",ipa:"/wer/",pos:"verb",example:"You should wear a coat outside.",translation:"Та гадаа пальто өмсөх хэрэгтэй.",level:"A2"},
+{en:"web",mn:"вэб; цахим сүлжээ",ipa:"/web/",pos:"noun",example:"I found the information on the web.",translation:"Би мэдээллийг вэбээс олсон.",level:"A2"},
+{en:"web page",mn:"вэб хуудас",ipa:"/ˈweb peɪdʒ/",pos:"noun",example:"This web page has useful information.",translation:"Энэ вэб хуудсанд хэрэгтэй мэдээлэл байна.",level:"A2"},
+{en:"website",mn:"вэбсайт; цахим хуудас",ipa:"/ˈwebsaɪt/",pos:"noun",example:"You can book a room on the hotel website.",translation:"Та зочид буудлын вэбсайтаар өрөө захиалж болно.",level:"A2"},
+{en:"weekday",mn:"ажлын өдөр",ipa:"/ˈwiːkdeɪ/",pos:"noun",example:"The library is open every weekday.",translation:"Номын сан ажлын өдөр бүр нээлттэй.",level:"A2"},
+{en:"weekly",mn:"долоо хоног тутмын; долоо хоног бүр",ipa:"/ˈwiːkli/",pos:"adjective",example:"We have a weekly English lesson.",translation:"Бид долоо хоног бүр англи хэлний хичээлтэй.",level:"A2"},
+{en:"welcome",mn:"тавтай морил; урьж байна",ipa:"/ˈwelkəm/",pos:"adjective",example:"You are welcome to join our class.",translation:"Та манай ангид нэгдэхэд тавтай морил.",level:"A2"},
+{en:"well known",mn:"алдартай; олонд танигдсан",ipa:"/ˌwel ˈnoʊn/",pos:"adjective",example:"The city is well known for its old buildings.",translation:"Энэ хот хуучны барилгуудаараа алдартай.",level:"A2"},
+{en:"west",mn:"баруун; баруун зүг",ipa:"/west/",pos:"noun",example:"The sun sets in the west.",translation:"Нар баруун зүгт жаргадаг.",level:"A2"},
+{en:"wet",mn:"нойтон; чийгтэй",ipa:"/wet/",pos:"adjective",example:"My shoes got wet in the rain.",translation:"Бороонд миний гутал норсон.",level:"A2"},
+{en:"whale",mn:"халим",ipa:"/weɪl/",pos:"noun",example:"We saw a whale during the boat trip.",translation:"Бид завиар аялж байхдаа халим харсан.",level:"A2"},
+{en:"wheel",mn:"дугуй; хүрд",ipa:"/wiːl/",pos:"noun",example:"One wheel on my bicycle is broken.",translation:"Миний дугуйн нэг дугуй эвдэрсэн.",level:"A2"},
+{en:"while",mn:"үед; зуур",ipa:"/waɪl/",pos:"conjunction",example:"Please wait here while I get the tickets.",translation:"Би тасалбар авах зуур энд хүлээнэ үү.",level:"A2"},
+{en:"whole",mn:"бүхэл; бүтэн",ipa:"/hoʊl/",pos:"adjective",example:"She ate the whole apple.",translation:"Тэр алимыг бүтнээр нь идсэн.",level:"A2"},
+{en:"whose",mn:"хэнний; хэний",ipa:"/huːz/",pos:"pronoun",example:"Whose bag is this?",translation:"Энэ хэний цүнх вэ?",level:"A2"},
+{en:"wide",mn:"өргөн",ipa:"/waɪd/",pos:"adjective",example:"The river is very wide here.",translation:"Энд гол маш өргөн.",level:"A2"},
+{en:"wifi",mn:"утасгүй интернет",ipa:"/ˈwaɪfaɪ/",pos:"noun",example:"Does this café have free wifi?",translation:"Энэ кафед үнэгүй wifi байдаг уу?",level:"A2"},
+{en:"wildlife",mn:"зэрлэг амьтан, ургамлын аймаг",ipa:"/ˈwaɪldlaɪf/",pos:"noun",example:"The park is famous for its wildlife.",translation:"Тус цэцэрлэгт хүрээлэн зэрлэг амьтдаараа алдартай.",level:"A2"},
+{en:"windsurfing",mn:"салхин серфинг",ipa:"/ˈwɪndsɜːrfɪŋ/",pos:"noun",example:"We tried windsurfing on our holiday.",translation:"Бид амралтаараа салхин серфинг туршиж үзсэн.",level:"A2"},
+{en:"windy",mn:"салхитай",ipa:"/ˈwɪndi/",pos:"adjective",example:"It is too windy to go sailing today.",translation:"Өнөөдөр дарвуулт завиар явахад хэтэрхий салхитай байна.",level:"A2"},
+{en:"wing",mn:"далавч",ipa:"/wɪŋ/",pos:"noun",example:"The bird hurt its wing.",translation:"Шувуу далавчаа гэмтээсэн.",level:"A2"},
+{en:"winner",mn:"ялагч",ipa:"/ˈwɪnər/",pos:"noun",example:"The winner received a small prize.",translation:"Ялагч жижиг шагнал авсан.",level:"A2"},
+{en:"wish",mn:"хүсэл; хүсэх",ipa:"/wɪʃ/",pos:"noun",example:"I have one wish for my birthday.",translation:"Надад төрсөн өдрөөрөө хүсэх нэг зүйл байна.",level:"A2"},
+{en:"without",mn:"-гүй; үгүйгээр",ipa:"/wɪˈðaʊt/",pos:"preposition",example:"I cannot cook without a knife.",translation:"Би хутгагүйгээр хоол хийж чадахгүй.",level:"A2"},
+{en:"wooden",mn:"модон",ipa:"/ˈwʊdən/",pos:"adjective",example:"They sat at a wooden table.",translation:"Тэд модон ширээний ард суув.",level:"A2"},
+{en:"wool",mn:"ноос",ipa:"/wʊl/",pos:"noun",example:"This sweater is made of wool.",translation:"Энэ цамц ноосоор хийгдсэн.",level:"A2"},
+{en:"work out",mn:"дасгал хийх",ipa:"/wɜːrk aʊt/",pos:"verb",example:"I work out at the gym twice a week.",translation:"Би долоо хоногт хоёр удаа фитнесст дасгал хийдэг.",level:"A2"},
+{en:"worker",mn:"ажилчин; ажилтан",ipa:"/ˈwɜːrkər/",pos:"noun",example:"Every worker must wear a safety helmet.",translation:"Ажилтан бүр хамгаалалтын малгай өмсөх ёстой.",level:"A2"},
+{en:"working hours",mn:"ажлын цаг",ipa:"/ˈwɜːrkɪŋ ˌaʊərz/",pos:"noun",example:"Please check the shop’s working hours online.",translation:"Дэлгүүрийн ажлын цагийг цахимаар шалгана уу.",level:"A2"},
+{en:"worried",mn:"санаа зовсон",ipa:"/ˈwɜːrid/",pos:"adjective",example:"My parents were worried about the storm.",translation:"Аав ээж маань шуурганы талаар санаа зовж байв.",level:"A2"},
+{en:"worry",mn:"санаа зовох",ipa:"/ˈwɜːri/",pos:"verb",example:"Do not worry about the small mistake.",translation:"Жижиг алдааны талаар санаа зовох хэрэггүй.",level:"A2"},
+{en:"worse",mn:"илүү муу; дор",ipa:"/wɜːrs/",pos:"adjective",example:"The weather is worse today than yesterday.",translation:"Өнөөдрийн цаг агаар өчигдрөөс муу байна.",level:"A2"},
+{en:"worst",mn:"хамгийн муу",ipa:"/wɜːrst/",pos:"adjective",example:"That was the worst meal I have ever had.",translation:"Тэр миний идэж байсан хамгийн муу хоол байлаа.",level:"A2"},
+{en:"wow",mn:"хөөх; гайхалтай",ipa:"/waʊ/",pos:"interjection",example:"Wow, your new bike looks great!",translation:"Хөөх, шинэ дугуй чинь үнэхээр гоё харагдаж байна!",level:"A2"},
+{en:"write down",mn:"тэмдэглэж бичих",ipa:"/raɪt daʊn/",pos:"verb",example:"Please write down the new words.",translation:"Шинэ үгсийг тэмдэглэж бичнэ үү.",level:"A2"},
+{en:"writer",mn:"зохиолч; бичээч",ipa:"/ˈraɪtər/",pos:"noun",example:"The writer is working on a new book.",translation:"Зохиолч шинэ ном дээр ажиллаж байна.",level:"A2"},
+{en:"writing",mn:"бичих; бичвэр",ipa:"/ˈraɪtɪŋ/",pos:"noun",example:"Her writing is easy to read.",translation:"Түүний бичвэр уншихад хялбар.",level:"A2"},
+{en:"Yeah!",mn:"тийм ээ; за",ipa:"/jæ/",pos:"interjection",example:"Yeah! We won the game!",translation:"Тийм ээ! Бид тоглолтод яллаа!",level:"A2"},
+{en:"yesterday",mn:"өчигдөр",ipa:"/ˈjestərdeɪ/",pos:"adverb",example:"I saw him yesterday at the market.",translation:"Би түүнийг өчигдөр зах дээр харсан.",level:"A2"},
+{en:"yet",mn:"хараахан; аль хэдийн",ipa:"/jet/",pos:"adverb",example:"Have you finished your homework yet?",translation:"Чи гэрийн даалгавраа хараахан дуусгаагүй юу?",level:"A2"},
+{en:"yoghurt",mn:"тараг",ipa:"/ˈjoʊɡərt/",pos:"noun",example:"I usually eat yoghurt for breakfast.",translation:"Би ихэвчлэн өглөөний цайндаа тараг иддэг.",level:"A2"},
+{en:"zebra",mn:"тахө",ipa:"/ˈziːbrə/",pos:"noun",example:"We saw a zebra at the zoo.",translation:"Бид амьтны хүрээлэнд тахө харсан.",level:"A2"},
+{en:"zero",mn:"тэг; 0",ipa:"/ˈzɪroʊ/",pos:"noun",example:"The temperature fell to zero last night.",translation:"Өнгөрсөн шөнө агаарын температур тэг хэм хүртэл буурсан.",level:"A2"},
+{en:"zoo",mn:"амьтны хүрээлэн",ipa:"/zuː/",pos:"noun",example:"The children enjoyed their visit to the zoo.",translation:"Хүүхдүүд амьтны хүрээлэнд очихдоо баяртай байв.",level:"A2"},
 ];
 
 export default function Vocabulary() {
