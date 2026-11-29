@@ -297,6 +297,14 @@ const words: Entry[] = [
 {en:"deterrence",mn:"урьдчилан сэргийлэх; тогтоон барих нөлөө",ipa:"/dɪˈterəns/",pos:"noun",example:"Visible security measures provide deterrence.",translation:"Ил харагдах хамгаалалтын арга хэмжээ зөрчлөөс сэргийлэх нөлөөтэй.",level:"C1"},
 {en:"discretion",mn:"шийдвэр гаргах эрх; нууц хадгалах чадвар",ipa:"/dɪˈskreʃn/",pos:"noun",example:"Use discretion when sharing internal data.",translation:"Дотоод өгөгдөл хуваалцахдаа болгоомжтой ханд.",level:"C1"},
 {en:"disingenuous",mn:"үнэнч бус; дүр эсгэсэн",ipa:"/ˌdɪsɪnˈdʒenjuəs/",pos:"adjective",example:"The explanation sounded disingenuous.",translation:"Тайлбар үнэн сэтгэлийн биш сонсогдсон.",level:"C1"},
+{en:"ceasefire",mn:"гал зогсоох; байлдааны ажиллагааг зогсоох",ipa:"/ˈsiːsfaɪə/",pos:"noun",example:"The two sides agreed to a ceasefire.",translation:"Хоёр тал гал зогсоохоор тохиролцсон.",level:"C1"},
+{en:"censure",mn:"зэмлэл; буруушаах",ipa:"/ˈsenʃə/",pos:"noun/verb",example:"The committee issued a formal censure.",translation:"Хороо албан ёсны зэмлэл гаргасан.",level:"C1"},
+{en:"chronic",mn:"архаг; удаан үргэлжилсэн",ipa:"/ˈkrɒnɪk/",pos:"adjective",example:"The region faces chronic water shortages.",translation:"Тус бүс нутаг усны архаг хомсдолтой тулгардаг.",level:"B2"},
+{en:"coerce",mn:"албадах; хүчээр тулгах",ipa:"/kəʊˈɜːs/",pos:"verb",example:"No one should coerce workers into unsafe tasks.",translation:"Хэнийг ч аюултай ажил хийхийг албадаж болохгүй.",level:"C1"},
+{en:"coincidental",mn:"санамсаргүй давхцсан",ipa:"/kəʊˌɪnsɪˈdentl/",pos:"adjective",example:"Their arrival was coincidental.",translation:"Тэдний ирсэн нь санамсаргүй давхцал байв.",level:"B2"},
+{en:"compassion",mn:"энэрэнгүй сэтгэл; өрөвч зан",ipa:"/kəmˈpæʃn/",pos:"noun",example:"Good leaders show compassion.",translation:"Сайн удирдагчид энэрэнгүй ханддаг.",level:"B1"},
+{en:"consolidate",mn:"нэгтгэх; бэхжүүлэх",ipa:"/kənˈsɒlɪdeɪt/",pos:"verb",example:"We consolidated the monthly reports.",translation:"Бид сарын тайлангуудыг нэгтгэсэн.",level:"B2"},
+{en:"constrain",mn:"хязгаарлах; барих",ipa:"/kənˈstreɪn/",pos:"verb",example:"A lack of funding may constrain growth.",translation:"Санхүүжилт дутмаг байх нь өсөлтийг хязгаарлаж магадгүй.",level:"B2"},
 
 ];
 
