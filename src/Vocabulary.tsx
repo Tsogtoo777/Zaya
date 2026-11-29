@@ -346,6 +346,22 @@ const words: Entry[] = [
 {en:"attitude",mn:"хандлага; байр суурь",ipa:"/ˈætɪtjuːd/",pos:"noun",example:"A positive attitude helps people learn.",translation:"Эерэг хандлага хүмүүст суралцахад тусалдаг.",level:"B1"},
 {en:"attribute",mn:"шинж чанар; хамааруулах",ipa:"/ˈætrɪbjuːt/",pos:"noun/verb",example:"Patience is a useful attribute for a teacher.",translation:"Тэвчээр бол багшид хэрэгтэй шинж чанар юм.",level:"B2"},
 
+{en:"busy",mn:"завгүй",ipa:"/ˈbɪzi/",pos:"adjective",example:"My father is busy today.",translation:"Аав өнөөдөр завгүй байна.",level:"A1"},
+{en:"cheap",mn:"хямд",ipa:"/tʃiːp/",pos:"adjective",example:"This shop sells cheap clothes.",translation:"Энэ дэлгүүр хямд хувцас зардаг.",level:"A1"},
+{en:"different",mn:"өөр; ялгаатай",ipa:"/ˈdɪfrənt/",pos:"adjective",example:"We have different opinions.",translation:"Бид өөр өөр үзэл бодолтой.",level:"A1"},
+{en:"expensive",mn:"үнэтэй",ipa:"/ɪkˈspensɪv/",pos:"adjective",example:"That phone is too expensive.",translation:"Тэр утас хэтэрхий үнэтэй.",level:"A1"},
+{en:"finish",mn:"дуусгах; дуусах",ipa:"/ˈfɪnɪʃ/",pos:"verb",example:"I finish work at six.",translation:"Би ажлаа зургаан цагт дуусгадаг.",level:"A1"},
+{en:"kitchen",mn:"гал тогоо",ipa:"/ˈkɪtʃɪn/",pos:"noun",example:"My mother is in the kitchen.",translation:"Ээж гал тогоонд байна.",level:"A1"},
+{en:"often",mn:"байнга; ойр ойрхон",ipa:"/ˈɒfn/",pos:"adverb",example:"We often go for a walk.",translation:"Бид ойр ойрхон салхинд гардаг.",level:"A1"},
+{en:"price",mn:"үнэ",ipa:"/praɪs/",pos:"noun",example:"What is the price of this bag?",translation:"Энэ цүнх ямар үнэтэй вэ?",level:"A1"},
+{en:"remember",mn:"санах; дурсах",ipa:"/rɪˈmembə/",pos:"verb",example:"Please remember my advice.",translation:"Миний зөвлөгөөг санаарай.",level:"A2"},
+{en:"forget",mn:"мартах",ipa:"/fəˈɡet/",pos:"verb",example:"Don't forget your keys.",translation:"Түлхүүрээ битгий мартаарай.",level:"A2"},
+{en:"relationship",mn:"харилцаа; холбоо",ipa:"/rɪˈleɪʃnʃɪp/",pos:"noun",example:"Trust is important in a relationship.",translation:"Харилцаанд итгэлцэл чухал.",level:"B1"},
+{en:"responsible",mn:"хариуцлагатай; хариуцах",ipa:"/rɪˈspɒnsəbl/",pos:"adjective",example:"Everyone is responsible for safety.",translation:"Аюулгүй байдлыг хүн бүр хариуцна.",level:"B1"},
+{en:"support",mn:"дэмжих; дэмжлэг",ipa:"/səˈpɔːt/",pos:"verb/noun",example:"My colleagues support my decision.",translation:"Хамт ажиллагсад маань миний шийдвэрийг дэмждэг.",level:"B1"},
+{en:"avoid",mn:"зайлсхийх; урьдчилан сэргийлэх",ipa:"/əˈvɔɪd/",pos:"verb",example:"Try to avoid unnecessary risks.",translation:"Шаардлагагүй эрсдэлээс зайлсхийхийг хичээ.",level:"B1"},
+{en:"evidence",mn:"нотолгоо; баримт",ipa:"/ˈevɪdəns/",pos:"noun",example:"There is no evidence of a problem.",translation:"Асуудал байгааг нотлох баримт алга.",level:"B1"},
+{en:"sustainable",mn:"тогтвортой; удаан хугацаанд хадгалагдах",ipa:"/səˈsteɪnəbl/",pos:"adjective",example:"The company is investing in sustainable energy.",translation:"Компани тогтвортой эрчим хүчид хөрөнгө оруулж байна.",level:"B2"},
 ];
 
 export default function Vocabulary() {
