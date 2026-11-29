@@ -461,7 +461,7 @@ const words: Entry[] = [
 {en:"offset",mn:"нөхөх; тэнцвэржүүлэх",ipa:"/ˈɒfset/",pos:"verb",example:"I want to learn how to use \"offset\" correctly.",translation:"Би \"offset\" гэдэг үгийг зөв хэрэглэж сурахыг хүсэж байна.",level:"B2"},
 {en:"preliminary",mn:"урьдчилсан; эхний шатны",ipa:"/prɪˈlɪmɪnəri/",pos:"adjective",example:"I want to learn how to use \"preliminary\" correctly.",translation:"Би \"preliminary\" гэдэг үгийг зөв хэрэглэж сурахыг хүсэж байна.",level:"B2"},
 {en:"proportion",mn:"харьцаа; хувь хэмжээ",ipa:"/prəˈpɔːʃn/",pos:"noun",example:"I want to learn how to use \"proportion\" correctly.",translation:"Би \"proportion\" гэдэг үгийг зөв хэрэглэж сурахыг хүсэж байна.",level:"B2"},
-{en:"regulate",mn:"зохицуулах; хянах",ipa:"/ˈreɡjuleɪt/",pos:"verb",example:"I want to learn how to use \"regulate\" correctly.",translation:"Би \"regulate\" гэдэг үгийг зөв хэрэглэж сурахыг хүсэж байна.",level:"B2"},,
+{en:"regulate",mn:"зохицуулах; хянах",ipa:"/ˈreɡjuleɪt/",pos:"verb",example:"I want to learn how to use \"regulate\" correctly.",translation:"Би \"regulate\" гэдэг үгийг зөв хэрэглэж сурахыг хүсэж байна.",level:"B2"},
 {en:"abandon",mn:"орхих; хаях",ipa:"/əˈbændən/",pos:"verb",example:"They had to abandon the plan because of the storm.",translation:"Тэд шуурганы улмаас төлөвлөгөөгөө орхихоос өөр аргагүй болсон.",level:"B1"},
 {en:"absence",mn:"эзгүй байх; байхгүй байдал",ipa:"/ˈæbsəns/",pos:"noun",example:"Her absence was noticed immediately.",translation:"Түүнийг байхгүй байгааг тэр даруй анзаарсан.",level:"B1"},
 {en:"absorb",mn:"шингээх; өөртөө авах",ipa:"/əbˈzɔːb/",pos:"verb",example:"Plants absorb water through their roots.",translation:"Ургамал үндсээрээ ус шингээдэг.",level:"B1"},
