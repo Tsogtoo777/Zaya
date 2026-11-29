@@ -2077,7 +2077,7 @@ const words: Entry[] = [
 {en:"Tuesday",mn:"мягмар гараг",ipa:"/ˈtuːzdeɪ/",pos:"noun",example:"I have a piano lesson on Tuesday.",translation:"Би мягмар гарагт төгөлдөр хуурын хичээлтэй.",level:"A2"},
 {en:"turn",mn:"эргэх; ээлж",ipa:"/tɜːrn/",pos:"verb",example:"Turn right at the next street.",translation:"Дараагийн гудамжаар баруун эргээрэй.",level:"A2"},
 {en:"twice",mn:"хоёр удаа",ipa:"/twaɪs/",pos:"adverb",example:"I brush my teeth twice a day.",translation:"Би өдөрт хоёр удаа шүдээ угаадаг.",level:"A2"},
-{en:"type",mn:"төрөл; шивэх",ipa:"/taɪp/",pos:"noun",example:"What type of music do you like?",translation:"Чи ямар төрлийн хөгжимд дуртай вэ?",level:"A2"},,
+{en:"type",mn:"төрөл; шивэх",ipa:"/taɪp/",pos:"noun",example:"What type of music do you like?",translation:"Чи ямар төрлийн хөгжимд дуртай вэ?",level:"A2"},
 {en:"umbrella",mn:"шүхэр",ipa:"/ʌmˈbrelə/",pos:"noun",example:"Take an umbrella because it may rain this afternoon.",translation:"Өнөөдөр үдээс хойш бороо орж магадгүй тул шүхэр аваарай.",level:"A2"}
 {en:"uncle",mn:"авга ах; нагац ах",ipa:"/ˈʌŋkəl/",pos:"noun",example:"My uncle lives in a small town near the sea.",translation:"Миний авга ах далайн ойролцоох жижиг хотод амьдардаг.",level:"A2"}
 {en:"under",mn:"доор; дор",ipa:"/ˈʌndər/",pos:"preposition",example:"The shoes are under the bed.",translation:"Гутал орны доор байна.",level:"A2"}
