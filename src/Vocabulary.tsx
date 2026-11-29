@@ -305,6 +305,7 @@ const words: Entry[] = [
 {en:"compassion",mn:"энэрэнгүй сэтгэл; өрөвч зан",ipa:"/kəmˈpæʃn/",pos:"noun",example:"Good leaders show compassion.",translation:"Сайн удирдагчид энэрэнгүй ханддаг.",level:"B1"},
 {en:"consolidate",mn:"нэгтгэх; бэхжүүлэх",ipa:"/kənˈsɒlɪdeɪt/",pos:"verb",example:"We consolidated the monthly reports.",translation:"Бид сарын тайлангуудыг нэгтгэсэн.",level:"B2"},
 {en:"constrain",mn:"хязгаарлах; барих",ipa:"/kənˈstreɪn/",pos:"verb",example:"A lack of funding may constrain growth.",translation:"Санхүүжилт дутмаг байх нь өсөлтийг хязгаарлаж магадгүй.",level:"B2"},
+{en:"conspicuous",mn:"нүдэнд илт тусах; анхаарал татах",ipa:"/kənˈspɪkjuəs/",pos:"adjective",example:"The warning sign was conspicuous.",translation:"Анхааруулах тэмдэг нүдэнд илт тусаж байв.",level:"C1"},
 
 ];
 
