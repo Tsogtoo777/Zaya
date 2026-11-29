@@ -552,7 +552,14 @@ const words: Entry[] = [
 {en:"reciprocal",mn:"харилцан; хоёр талын",ipa:"/rɪˈsɪprəkl/",pos:"adjective",example:"The partnership is based on reciprocal benefits.",translation:"Түншлэл харилцан ашигтай байдалд үндэслэсэн.",level:"C1"},
 {en:"redundant",mn:"илүүдэл; шаардлагагүй",ipa:"/rɪˈdʌndənt/",pos:"adjective",example:"Remove redundant entries before publishing the list.",translation:"Жагсаалтыг нийтлэхээс өмнө илүүдэл бичлэгүүдийг устга.",level:"B2"},
 {en:"resilient",mn:"дасан зохицох чадвартай; тэсвэртэй",ipa:"/rɪˈzɪliənt/",pos:"adjective",example:"A resilient system can recover quickly after a failure.",translation:"Тэсвэртэй систем эвдрэлийн дараа хурдан сэргэж чадна.",level:"C1"},
-{en:"transient",mn:"түр зуурын; богино хугацааны",ipa:"/ˈtrænziənt/",pos:"adjective",example:"The sensor recorded a transient increase in temperature.",translation:"Мэдрэгч температур түр зуур нэмэгдсэнийг бүртгэсэн.",level:"C1"}
+{en:"transient",mn:"түр зуурын; богино хугацааны",ipa:"/ˈtrænziənt/",pos:"adjective",example:"The sensor recorded a transient increase in temperature.",translation:"Мэдрэгч температур түр зуур нэмэгдсэнийг бүртгэсэн.",level:"C1"},
+{en:"constrainable",mn:"хязгаарлаж болох",ipa:"/kənˈstreɪnəbl/",pos:"adjective",example:"The risk is constrainable with proper controls.",translation:"Зөв хяналтын арга хэмжээ авбал эрсдэлийг хязгаарлаж болно.",level:"C1"},
+{en:"defer",mn:"хойшлуулах; түр азнах",ipa:"/dɪˈfɜː/",pos:"verb",example:"We decided to defer the purchase until next quarter.",translation:"Бид худалдан авалтыг дараагийн улирал хүртэл хойшлуулахаар шийдсэн.",level:"B2"},
+{en:"entail",mn:"шаардах; дагуулах",ipa:"/ɪnˈteɪl/",pos:"verb",example:"The upgrade will entail some temporary downtime.",translation:"Шинэчлэлт нь түр хугацааны сул зогсолт шаардана.",level:"C1"},
+{en:"impartial",mn:"төвийг сахисан; шударга",ipa:"/ɪmˈpɑːʃl/",pos:"adjective",example:"An impartial review helps resolve the disagreement.",translation:"Төвийг сахисан үнэлгээ санал зөрөлдөөнийг шийдвэрлэхэд тусалдаг.",level:"C1"},
+{en:"inference",mn:"дүгнэлт; таамаглан гаргасан санаа",ipa:"/ˈɪnfərəns/",pos:"noun",example:"That inference is not supported by the available data.",translation:"Тэр дүгнэлтийг байгаа мэдээлэл батлахгүй байна.",level:"C1"},
+{en:"predominant",mn:"давамгайлсан; зонхилох",ipa:"/prɪˈdɒmɪnənt/",pos:"adjective",example:"Human error was the predominant cause of the incident.",translation:"Хүний алдаа уг ослын зонхилох шалтгаан байсан.",level:"C1"},
+{en:"reiterate",mn:"дахин онцлон хэлэх; давтан мэдэгдэх",ipa:"/riˈɪtəreɪt/",pos:"verb",example:"The manager reiterated the importance of accurate records.",translation:"Менежер үнэн зөв бүртгэлийн ач холбогдлыг дахин онцолсон.",level:"C1"}
 ];
 
 export default function Vocabulary() {
