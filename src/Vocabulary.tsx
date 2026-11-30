@@ -3904,7 +3904,7 @@ export const words = ([
 {en:"example",mn:"жишээ",ipa:"/ɪɡˈzæmpəl/",pos:"noun",example:"This report is a good example of clear communication.",translation:"Энэ тайлан бол ойлгомжтой харилцааны сайн жишээ юм.",level:"B1"},
 {en:"expect",mn:"хүлээх; найдах",ipa:"/ɪkˈspekt/",pos:"verb",example:"We expect the replacement parts to arrive soon.",translation:"Орлуулах сэлбэг удахгүй ирнэ гэж бид хүлээж байна.",level:"B1"},
 {en:"explain",mn:"тайлбарлах",ipa:"/ɪkˈspleɪn/",pos:"verb",example:"Can you explain how the system works?",translation:"Систем хэрхэн ажилладгийг тайлбарлаж өгч болох уу?",level:"B1"},
-{en:"flexible",mn:"уян хатан",ipa:"/ˈfleksəbəl/",pos:"adjective",example:"We need a flexible plan in case conditions change.",translation:"Нөхцөл байдал өөрчлөгдвөл ашиглах уян хатан төлөвлөгөө хэрэгтэй.",level:"B1"}
+{en:"flexible",mn:"уян хатан",ipa:"/ˈfleksəbəl/",pos:"adjective",example:"We need a flexible plan in case conditions change.",translation:"Нөхцөл байдал өөрчлөгдвөл ашиглах уян хатан төлөвлөгөө хэрэгтэй.",level:"B1"},
 {en:"blue",mn:"цэнхэр; хөх",ipa:"/bluː/",pos:"adjective",example:"The sky is blue.",translation:"Тэнгэр цэнхэр.",level:"A0"},
 {en:"yellow",mn:"шар",ipa:"/ˈjeləʊ/",pos:"adjective",example:"The sun is yellow.",translation:"Нар шар.",level:"A0"},
 {en:"white",mn:"цагаан",ipa:"/waɪt/",pos:"adjective",example:"My shirt is white.",translation:"Миний цамц цагаан.",level:"A0"},
