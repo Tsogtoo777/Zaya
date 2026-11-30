@@ -114,6 +114,39 @@ const a0SentenceLessons: Lesson[] = [
   {en:"Do you like music?",mn:"Чи хөгжимд дуртай юу?",ipa:"/duː juː laɪk ˈmjuːzɪk/",example:"Do + you + үндсэн үйл үг?",translation:"Чи хөгжимд дуртай юу?"},
   {en:"I am from Mongolia.",mn:"Би Монголоос ирсэн.",ipa:"/aɪ æm frəm mɒŋˈɡəʊliə/",example:"I am from + улс.",translation:"Би Монголоос ирсэн."}
  ]}];
+const a1GrammarLessons: Lesson[] = [
+ {id:"a1-grammar-be",level:"A1",title:"am · is · are",subtitle:"Би, чи, тэр — be үйл үг",words:[
+  {en:"I am happy.",mn:"Би баяртай байна.",ipa:"/aɪ æm ˈhæpi/",example:"I → am. I am happy.",translation:"Би баяртай байна."},
+  {en:"You are kind.",mn:"Чи сайхан сэтгэлтэй.",ipa:"/juː ɑː kaɪnd/",example:"You / We / They → are.",translation:"Чи сайхан сэтгэлтэй."},
+  {en:"She is a teacher.",mn:"Тэр эмэгтэй багш.",ipa:"/ʃiː ɪz ə ˈtiːtʃə/",example:"He / She / It → is.",translation:"Тэр эмэгтэй багш."},
+  {en:"We are friends.",mn:"Бид найзууд.",ipa:"/wiː ɑː frendz/",example:"We → are. Олон тоонд are хэрэглэнэ.",translation:"Бид найзууд."},
+  {en:"They are at home.",mn:"Тэд гэртээ байна.",ipa:"/ðeɪ ɑː æt həʊm/",example:"They → are.",translation:"Тэд гэртээ байна."}
+ ]},
+ {id:"a1-grammar-articles",level:"A1",title:"a · an · олон тоо",subtitle:"Нэр үгийн өмнөх ялгаа",words:[
+  {en:"This is a pen.",mn:"Энэ бол үзэг.",ipa:"/ðɪs ɪz ə pen/",example:"Эгшиг авиагаар эхлээгүй ганц тооны нэр үгийн өмнө a.",translation:"Энэ бол үзэг."},
+  {en:"It is an apple.",mn:"Энэ бол алим.",ipa:"/ɪt ɪz ən ˈæpl/",example:"Эгшиг авиагаар эхэлсэн үгийн өмнө an.",translation:"Энэ бол алим."},
+  {en:"I have two books.",mn:"Надад хоёр ном байна.",ipa:"/aɪ hæv tuː bʊks/",example:"Олон тоонд ихэвчлэн нэр үгэнд -s нэмнэ.",translation:"Надад хоёр ном байна."},
+  {en:"These are my bags.",mn:"Эдгээр бол миний цүнхнүүд.",ipa:"/ðiːz ɑː maɪ bæɡz/",example:"These = эдгээр. Олон зүйл заана.",translation:"Эдгээр бол миний цүнхнүүд."}
+ ]},
+ {id:"a1-grammar-present",level:"A1",title:"Present Simple · Өдөр тутмын үйлдэл",subtitle:"Дадал, давтамж",words:[
+  {en:"I work every day.",mn:"Би өдөр бүр ажилладаг.",ipa:"/aɪ wɜːk ˈevri deɪ/",example:"I / You / We / They + үйл үгийн үндсэн хэлбэр.",translation:"Би өдөр бүр ажилладаг."},
+  {en:"She works at a school.",mn:"Тэр сургуульд ажилладаг.",ipa:"/ʃiː wɜːks æt ə skuːl/",example:"He / She / It үед үйл үгэнд ихэвчлэн -s нэмнэ.",translation:"Тэр сургуульд ажилладаг."},
+  {en:"I drink water.",mn:"Би ус уудаг.",ipa:"/aɪ drɪŋk ˈwɔːtə/",example:"Өдөр тутмын дадлыг Present Simple-ээр хэлнэ.",translation:"Би ус уудаг."},
+  {en:"He plays football.",mn:"Тэр хөл бөмбөг тоглодог.",ipa:"/hiː pleɪz ˈfʊtbɔːl/",example:"He + plays. Үйл үгэнд -s нэмэгдэнэ.",translation:"Тэр хөл бөмбөг тоглодог."}
+ ]},
+ {id:"a1-grammar-can",level:"A1",title:"can · can't · Чадах, чадахгүй",subtitle:"Чадвар илэрхийлэх",words:[
+  {en:"I can swim.",mn:"Би сэлж чадна.",ipa:"/aɪ kæn swɪm/",example:"can + үйл үгийн үндсэн хэлбэр.",translation:"Би сэлж чадна."},
+  {en:"She can speak English.",mn:"Тэр англиар ярьж чадна.",ipa:"/ʃiː kæn spiːk ˈɪŋɡlɪʃ/",example:"can-ийн дараа үйл үгэнд -s нэмэхгүй.",translation:"Тэр англиар ярьж чадна."},
+  {en:"I can't drive.",mn:"Би машин жолоодож чадахгүй.",ipa:"/aɪ kɑːnt draɪv/",example:"can't = cannot. Чадахгүй гэсэн үгүйсгэл.",translation:"Би машин жолоодож чадахгүй."},
+  {en:"Can you help me?",mn:"Чи надад тусалж чадах уу?",ipa:"/kæn juː help miː/",example:"Can + эзэн бие + үйл үг? гэж асууна.",translation:"Чи надад тусалж чадах уу?"}
+ ]},
+ {id:"a1-grammar-place",level:"A1",title:"in · on · under · Байрлал",subtitle:"Юм хаана байгааг хэлэх",words:[
+  {en:"The book is on the table.",mn:"Ном ширээн дээр байна.",ipa:"/ðə bʊk ɪz ɒn ðə ˈteɪbl/",example:"on = дээр, гадаргуу дээр хүрч байрлах.",translation:"Ном ширээн дээр байна."},
+  {en:"The cat is under the chair.",mn:"Муур сандлын доор байна.",ipa:"/ðə kæt ɪz ˈʌndə ðə tʃeə/",example:"under = доор.",translation:"Муур сандлын доор байна."},
+  {en:"I am in the room.",mn:"Би өрөөнд байна.",ipa:"/aɪ æm ɪn ðə ruːm/",example:"in = дотор.",translation:"Би өрөөнд байна."},
+  {en:"The school is near my home.",mn:"Сургууль миний гэрийн ойролцоо байдаг.",ipa:"/ðə skuːl ɪz nɪə maɪ həʊm/",example:"near = ойролцоо.",translation:"Сургууль миний гэрийн ойролцоо байдаг."}
+ ]}
+];
 const a1LessonTitles = ["Мэндчилгээ ба харилцаа","Гэр бүл ба хүмүүс","Гэр орон ба эд зүйлс","Өдөр тутмын амьдрал","Хоол, уух зүйл","Цаг хугацаа ба хуваарь","Хот, газар ба чиглэл","Аялал ба тээвэр","Өнгө, хэмжээ ба шинж","Үйлдэл ба чадвар","Байгаль ба амьтад","Холимог бататгал"];
 const a1Source = vocabularyWords.filter(w => w.level === "A1");
 const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}, (_, index) => ({
@@ -123,14 +156,14 @@ const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}
  subtitle: `A1 · Багц ${index + 1} · ${Math.min(10, a1Source.length - index * 10)} үг`,
  words: a1Source.slice(index * 10, (index + 1) * 10).map(w => ({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))
 }));
-const lessons: Lesson[] = [...a0Lessons, ...a0SentenceLessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
+const lessons: Lesson[] = [...a0Lessons, ...a0SentenceLessons, ...a1GrammarLessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
 const levels:Level[]=["A0","A1","A2","B1","B2","C1"];
 const stories=[{title:"Нар жаргах хүртэл",en:"Until the Sun Goes Down",level:"A2",chapters:9,desc:"Хоёр найзын нэг өдрийн аялал, нөхөрлөлийн тухай богино өгүүллэг.",time:"12–15 мин",cover:"🌅"},{title:"Нэг хуудасны дараа",en:"After One Page",level:"A2",chapters:9,desc:"Ном унших дургүй нэгэн залуугийн сонирхол хэрхэн өөрчлөгдөх тухай.",time:"9–11 мин",cover:"📖"},{title:"Эвхсэн захтай малгай",en:"A Cap with a Folded Edge",level:"A2",chapters:7,desc:"Ах дүү хоёрын хөгжилтэй адал явдал.",time:"9–11 мин",cover:"🧢"},{title:"Гутлын эгнээ",en:"A Line of Shoes",level:"A2",chapters:7,desc:"Гэр бүл, өдөр тутмын амьдралын тухай дулаан түүх.",time:"9–11 мин",cover:"👟"}];
 const readProgress=()=>{try{return JSON.parse(localStorage.getItem("zaya-progress")||'{"xp":0,"done":[],"streak":1}')}catch{return{xp:0,done:[],streak:1}}};
 type Tab="learn"|"read"|"cards"|"octo"|"friends";
 export default function App(){
  const [progress,setProgress]=useState<{xp:number;done:string[];streak:number}>(readProgress);
- const [tab,setTab]=useState<Tab>("learn"); const [level,setLevel]=useState<Level>("A1");
+ const [tab,setTab]=useState<Tab>("learn"); const [level,setLevel]=useState<Level>("A0");
  const [active,setActive]=useState<Lesson|null>(null); const [step,setStep]=useState(0); const [answer,setAnswer]=useState(""); const [feedback,setFeedback]=useState(""); const [lessonPhase,setLessonPhase]=useState<"learn"|"practice">("learn"); const [selectedMeaning,setSelectedMeaning]=useState(""); const [orderedWords,setOrderedWords]=useState<string[]>([]); const [correctCount,setCorrectCount]=useState(0); const [mistakes,setMistakes]=useState<string[]>([]); const [lessonComplete,setLessonComplete]=useState(false); const [answered,setAnswered]=useState(false);
  const [cardIndex,setCardIndex]=useState(0); const [flipped,setFlipped]=useState(false); const [saved,setSaved]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem("zaya-bookmarks")||"[]")}catch{return[]}});
  const [story,setStory]=useState<number|null>(null); const [storyQuery,setStoryQuery]=useState(""); const [chat,setChat]=useState<{from:"octo"|"you";text:string}[]>([{from:"octo",text:"Сайн уу! Би Octo. Өнөөдөр англиар юуны талаар ярилцмаар байна?"}]); const [message,setMessage]=useState(""); const [phonicsOpen,setPhonicsOpen]=useState(false); const [letterIndex,setLetterIndex]=useState(0);
