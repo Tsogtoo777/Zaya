@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import Vocabulary, { words as vocabularyWords } from "./Vocabulary";
 import { BookOpen, Bookmark, Brain, Check, ChevronRight, Flame, GraduationCap, Headphones, Home, Layers, Library, Mic, MessageCircle, Play, Search, Send, Sparkles, Star, Target, Trophy, Users, Volume2, X } from "lucide-react";
 
-type Level = "A1" | "A2" | "B1" | "B2" | "C1";
+type Level = "A0" | "A1" | "A2" | "B1" | "B2" | "C1";
 type Word = { en: string; mn: string; ipa: string; example: string; translation?: string; pos?: string };
 type Lesson = { id: string; level: Level; title: string; subtitle: string; words: Word[] };
 const curatedLessons: Lesson[] = [
@@ -23,6 +23,22 @@ const curatedLessons: Lesson[] = [
  {id:"b1-communication",level:"B1",title:"Харилцаа, санал бодол",subtitle:"Communication & opinions",words:[{en:"opinion",mn:"санал бодол",ipa:"/əˈpɪnjən/",example:"In my opinion, this plan will work."},{en:"agree",mn:"санал нийлэх",ipa:"/əˈɡriː/",example:"I agree with your idea."},{en:"disagree",mn:"санал нийлэхгүй байх",ipa:"/ˌdɪsəˈɡriː/",example:"I disagree with that decision."},{en:"explain",mn:"тайлбарлах",ipa:"/ɪkˈspleɪn/",example:"Could you explain the reason?"},{en:"instead",mn:"оронд нь",ipa:"/ɪnˈsted/",example:"Let's walk instead of taking a taxi."}]},
  {id:"b1-experience",level:"B1",title:"Туршлага, төлөвлөгөө",subtitle:"Experience & plans",words:[{en:"recently",mn:"саяхан",ipa:"/ˈriːsəntli/",example:"I recently changed my job."},{en:"already",mn:"аль хэдийн",ipa:"/ɔːlˈredi/",example:"She has already finished the task."},{en:"yet",mn:"хараахан; аль хэдийн (асуултанд)",ipa:"/jet/",example:"Have you called him yet?"},{en:"plan",mn:"төлөвлөгөө; төлөвлөх",ipa:"/plæn/",example:"We plan to travel next month."},{en:"experience",mn:"туршлага",ipa:"/ɪkˈspɪəriəns/",example:"It was a useful experience."}]}
 ];
+const a0Source = vocabularyWords.filter(w => w.level === "A0");
+const a0LessonSpecs = [
+ ["a0-colors","Өнгө","Colours",11],
+ ["a0-numbers-1","0–10 хүртэл тоолъё","Numbers 0–10",11],
+ ["a0-numbers-2","11–100 хүртэл тоолъё","Numbers 11–100",18],
+ ["a0-calendar","Гараг ба сар","Days & months",19],
+ ["a0-shapes","Дүрс ба хэмжээ","Shapes & sizes",8],
+ ["a0-classroom","Анги танхим","In the classroom",9],
+ ["a0-home","Гэр ба эд зүйлс","At home",8],
+ ["a0-food","Жимс ба хүнс","Fruit & food",8]
+] as const;
+let a0Offset = 0;
+const a0Lessons: Lesson[] = a0LessonSpecs.map(([id,title,subtitle,count]) => {
+ const group = a0Source.slice(a0Offset,a0Offset+count); a0Offset += count;
+ return {id,level:"A0" as Level,title,subtitle,words:group.map(w=>({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))};
+});
 const a1LessonTitles = ["Мэндчилгээ ба харилцаа","Гэр бүл ба хүмүүс","Гэр орон ба эд зүйлс","Өдөр тутмын амьдрал","Хоол, уух зүйл","Цаг хугацаа ба хуваарь","Хот, газар ба чиглэл","Аялал ба тээвэр","Өнгө, хэмжээ ба шинж","Үйлдэл ба чадвар","Байгаль ба амьтад","Холимог бататгал"];
 const a1Source = vocabularyWords.filter(w => w.level === "A1");
 const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}, (_, index) => ({
@@ -32,8 +48,8 @@ const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}
  subtitle: `A1 · Багц ${index + 1} · ${Math.min(10, a1Source.length - index * 10)} үг`,
  words: a1Source.slice(index * 10, (index + 1) * 10).map(w => ({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))
 }));
-const lessons: Lesson[] = [...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
-const levels:Level[]=["A1","A2","B1","B2","C1"];
+const lessons: Lesson[] = [...a0Lessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
+const levels:Level[]=["A0","A1","A2","B1","B2","C1"];
 const stories=[{title:"Нар жаргах хүртэл",en:"Until the Sun Goes Down",level:"A2",chapters:9,desc:"Хоёр найзын нэг өдрийн аялал, нөхөрлөлийн тухай богино өгүүллэг.",time:"12–15 мин",cover:"🌅"},{title:"Нэг хуудасны дараа",en:"After One Page",level:"A2",chapters:9,desc:"Ном унших дургүй нэгэн залуугийн сонирхол хэрхэн өөрчлөгдөх тухай.",time:"9–11 мин",cover:"📖"},{title:"Эвхсэн захтай малгай",en:"A Cap with a Folded Edge",level:"A2",chapters:7,desc:"Ах дүү хоёрын хөгжилтэй адал явдал.",time:"9–11 мин",cover:"🧢"},{title:"Гутлын эгнээ",en:"A Line of Shoes",level:"A2",chapters:7,desc:"Гэр бүл, өдөр тутмын амьдралын тухай дулаан түүх.",time:"9–11 мин",cover:"👟"}];
 const readProgress=()=>{try{return JSON.parse(localStorage.getItem("zaya-progress")||'{"xp":0,"done":[],"streak":1}')}catch{return{xp:0,done:[],streak:1}}};
 type Tab="learn"|"read"|"cards"|"octo"|"friends";
