@@ -180,3 +180,9 @@ body{background:#160f25;color:#fbf8ff}
 .zaya-mascot .zaya-mascot-mark{display:grid;place-items:center;width:100%;height:100%;border-radius:inherit;background:radial-gradient(circle at 35% 20%,#ff9be1,#a34df1 48%,#4b247e);box-shadow:0 8px 24px #a64eff55,inset 0 0 0 2px #ffffff55}
 .zaya-mascot .zaya-hi{right:-5px;top:-12px}
 @media(max-width:480px){.welcome-row{gap:8px}.welcome-row h1{font-size:clamp(25px,7vw,34px);line-height:1.16}.welcome-row p{font-size:14px;line-height:1.45}.mascot.zaya-mascot{width:64px;height:64px;min-width:64px;flex-basis:64px;border-radius:21px;font-size:42px}}
+
+/* Clean compact mascot placeholder until the approved character artwork is installed */
+.mascot.zaya-mascot{width:86px;height:86px;min-width:86px;flex:0 0 86px;border-radius:28px;background:linear-gradient(145deg,#b65df5 0%,#7938c7 52%,#4c267e 100%);display:grid;place-items:center;position:relative;box-shadow:0 9px 26px #a64eff55,inset 0 0 0 2px #ffffff55;overflow:visible!important}
+.zaya-mascot .zaya-mascot-mark{font-family:Georgia,serif;font-size:48px;line-height:1;color:#fff0ff;text-shadow:0 2px 8px #4c267e}
+.zaya-mascot .zaya-hi{right:-8px;top:-15px;z-index:2;padding:7px 12px;font-size:12px}
+@media(max-width:480px){.mascot.zaya-mascot{width:68px;height:68px;min-width:68px;flex-basis:68px;border-radius:23px}.zaya-mascot .zaya-mascot-mark{font-size:39px}.zaya-mascot .zaya-hi{right:-6px;top:-14px;font-size:11px}}
