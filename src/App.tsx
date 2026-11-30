@@ -30,9 +30,9 @@ const a0LessonSpecs = [
  ["a0-numbers-2","11–100 хүртэл тоолъё","Numbers 11–100",18],
  ["a0-calendar","Гараг ба сар","Days & months",19],
  ["a0-shapes","Дүрс ба хэмжээ","Shapes & sizes",8],
- ["a0-classroom","Анги танхим","In the classroom",9],
- ["a0-home","Гэр ба эд зүйлс","At home",8],
- ["a0-food","Жимс ба хүнс","Fruit & food",8]
+ ["a0-classroom","Анги танхим","In the classroom",10],
+ ["a0-home","Гэр ба эд зүйлс","At home",7],
+ ["a0-food","Жимс ба хүнс","Fruit & food",7]
 ] as const;
 let a0Offset = 0;
 const a0Lessons: Lesson[] = a0LessonSpecs.map(([id,title,subtitle,count]) => {
