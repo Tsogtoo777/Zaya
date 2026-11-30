@@ -62,3 +62,61 @@
 .review-bank{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .review-bank p{margin:5px 0 0;color:#a9a1b4;font-size:12px}
 .review-bank .purple-btn{white-space:nowrap}
+
+
+/* Zaya UI refresh — mobile-first learning dashboard */
+.octo-app{background:radial-gradient(ellipse at 50% -18%,#34244f 0%,#171521 34%,#101014 72%);color:#f7f3ff}
+.octo-top{position:sticky;top:0;z-index:30;height:68px;background:#111018df;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff0d}
+.octo-brand{font-size:16px;letter-spacing:1.8px}
+.octo-logo{background:linear-gradient(145deg,#9d78ee,#6442a8);box-shadow:0 5px 20px #9169df44;color:white}
+.top-stats{gap:9px}
+.top-stats span{padding:7px 10px;border:1px solid #ffffff12;border-radius:20px;background:#ffffff08;font-size:11px}
+.octo-content{max-width:820px;padding-top:24px}
+.welcome-row{position:relative;isolation:isolate;min-height:174px;padding:26px 23px;margin-bottom:17px;border:1px solid #8c6acb55;border-radius:25px;background:radial-gradient(circle at 90% 15%,#7452a755,transparent 32%),linear-gradient(125deg,#29203b,#1c1a29 65%,#252036);box-shadow:0 18px 45px #0003;overflow:hidden}
+.welcome-row:after{content:"";position:absolute;z-index:-1;width:190px;height:190px;border-radius:50%;right:-65px;bottom:-120px;background:#a77aff24;filter:blur(2px)}
+.welcome-row h1{font-size:clamp(25px,5.6vw,34px);letter-spacing:-.8px;max-width:390px}
+.welcome-row h1 em{color:#c5a8ff}
+.welcome-row p{color:#c0b8cd}
+.mascot{font-size:70px;filter:drop-shadow(0 12px 18px #a77aff44)}
+.mascot span{background:#49376a;color:#f3eaff}
+.daily-card{border:1px solid #70542f;background:linear-gradient(110deg,#352817,#211c19);box-shadow:0 10px 28px #0002}
+.daily-icon{background:#61451f;color:#ffd083}
+.stats-grid{gap:12px;margin:16px 0 24px}
+.stat-tile{position:relative;padding:16px 15px;border:1px solid #ffffff12;border-radius:18px;background:linear-gradient(150deg,#24212d,#19181f);box-shadow:0 8px 22px #0002}
+.stat-tile svg{color:#c5a4ff}
+.stat-tile b{font-size:25px;letter-spacing:-.5px}
+.section-title{margin:30px 2px 14px}
+.section-title h2{font-size:21px;letter-spacing:-.35px}
+.level-pills{gap:9px;padding:2px 0 8px}
+.level-pills button{border:1px solid #ffffff18;background:#1d1a25;color:#bdb5c9;border-radius:13px;padding:9px 15px;font-weight:800}
+.level-pills button.chosen{background:linear-gradient(135deg,#8c65d5,#62459c);border-color:#b99af5;color:white;box-shadow:0 5px 16px #8057c944}
+.lesson-list{gap:10px}
+.lesson-tile{padding:15px;border:1px solid #ffffff12;border-radius:18px;background:linear-gradient(115deg,#211e29,#19181f);box-shadow:0 7px 18px #0002;transition:transform .18s,border-color .18s,background .18s}
+.lesson-tile:hover{transform:translateY(-2px);border-color:#8063b7;background:linear-gradient(115deg,#292238,#1c1a23)}
+.lesson-symbol{width:50px;height:50px;background:linear-gradient(145deg,#3a2d50,#292333);border:1px solid #ffffff0d}
+.lesson-info b{font-size:15px;letter-spacing:-.2px}
+.lesson-go{background:#3c2e55;color:#d8c4ff}
+.progress-panel,.review-bank{border-color:#ffffff16;background:linear-gradient(145deg,#24202e,#19181f);box-shadow:0 8px 22px #0002}
+.embedded-vocab{background:#19181f;border-color:#ffffff16}
+.bottom-nav{height:76px;background:#100f16eF;backdrop-filter:blur(18px);border-top:1px solid #ffffff12;box-shadow:0 -10px 30px #0002}
+.bottom-nav button{transition:background .18s,color .18s}
+.bottom-nav button.active{background:#332747;color:#d1b8ff}
+.bottom-nav button span{font-size:10px;letter-spacing:.1px}
+.roleplay-card{border-radius:18px!important;box-shadow:0 8px 22px #0002}
+@media(min-width:760px){
+ .octo-content{padding:30px 28px 52px}
+ .welcome-row{padding:30px 32px;min-height:190px}
+ .lesson-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bottom-nav{max-width:560px;left:50%;right:auto;transform:translateX(-50%);bottom:14px;border:1px solid #ffffff1a;border-radius:22px;padding:7px 12px;height:70px;box-shadow:0 12px 45px #0008}
+ .octo-app{padding-bottom:110px}
+}
+@media(max-width:420px){
+ .octo-content{padding-left:15px;padding-right:15px}
+ .welcome-row{padding:21px 17px;min-height:155px}
+ .mascot{font-size:58px}
+ .top-stats{gap:5px}
+ .top-stats span{padding:6px 7px;font-size:10px}
+ .stat-tile{padding:13px 11px}
+ .stat-tile b{font-size:22px}
+ .level-progress-row{grid-template-columns:70px 1fr 38px;gap:7px}
+}
