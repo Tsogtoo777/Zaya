@@ -4,7 +4,7 @@ import { Bookmark, Search, Volume2 } from "lucide-react";
 type Level = "A1" | "A2" | "B1" | "B2" | "C1";
 type Entry = { en: string; mn: string; ipa: string; pos: string; example: string; translation: string; level: Level };
 
-const words: Entry[] = [
+const words = ([
 {en:"aberration",mn:"гажуудал; хэвийн бус үзэгдэл",ipa:"/ˌæbəˈreɪʃən/",pos:"noun",example:"The unusual reading was an aberration caused by a faulty sensor.",translation:"Хэвийн бус заалт нь мэдрэгчийн гэмтлээс үүдсэн гажуудал байв.",level:"C1"},
 {en:"abeyance",mn:"түр түдгэлзүүлсэн байдал",ipa:"/əˈbeɪəns/",pos:"noun",example:"The proposal remained in abeyance until the court made its decision.",translation:"Шүүх шийдвэрээ гаргах хүртэл санал түр түдгэлзсэн хэвээр байв.",level:"C1"},
 {en:"abhor",mn:"жигших; үзэн ядах",ipa:"/əbˈhɔːr/",pos:"verb",example:"She abhors wasting clean water at the worksite.",translation:"Тэр ажлын талбай дээр цэвэр ус үрэхийг жигшдэг.",level:"C1"},
@@ -3905,7 +3905,7 @@ const words: Entry[] = [
 {en:"expect",mn:"хүлээх; найдах",ipa:"/ɪkˈspekt/",pos:"verb",example:"We expect the replacement parts to arrive soon.",translation:"Орлуулах сэлбэг удахгүй ирнэ гэж бид хүлээж байна.",level:"B1"},
 {en:"explain",mn:"тайлбарлах",ipa:"/ɪkˈspleɪn/",pos:"verb",example:"Can you explain how the system works?",translation:"Систем хэрхэн ажилладгийг тайлбарлаж өгч болох уу?",level:"B1"},
 {en:"flexible",mn:"уян хатан",ipa:"/ˈfleksəbəl/",pos:"adjective",example:"We need a flexible plan in case conditions change.",translation:"Нөхцөл байдал өөрчлөгдвөл ашиглах уян хатан төлөвлөгөө хэрэгтэй.",level:"B1"}
-];
+] as (Entry | undefined)[]).filter((entry) => entry !== undefined) as Entry[];
 
 export default function Vocabulary() {
  const [query,setQuery] = useState("");
