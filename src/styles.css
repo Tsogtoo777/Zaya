@@ -120,3 +120,52 @@
  .stat-tile b{font-size:22px}
  .level-progress-row{grid-template-columns:70px 1fr 38px;gap:7px}
 }
+
+
+/* Zaya visual system v1 — purple, lavender and sakura pink */
+:root{
+  --zaya-primary:#7652D6;
+  --zaya-primary-dark:#51369E;
+  --zaya-lavender:#EEE8FF;
+  --zaya-bg:#160f25;
+  --zaya-card:#211832;
+  --zaya-pink:#ff72c6;
+  --zaya-gold:#FFC857;
+}
+body{background:#160f25;color:#fbf8ff}
+.octo-app{background:radial-gradient(ellipse at 50% -15%,#46246f 0%,#1c122e 45%,#130e20 100%);color:#fbf8ff}
+.octo-top{background:#1b1228cc;border-bottom:1px solid #ffffff12;backdrop-filter:blur(18px)}
+.octo-brand{letter-spacing:1px}
+.octo-brand i{color:#ff8bd4}
+.octo-logo,.zaya-logo-mark{background:linear-gradient(145deg,#a35bfa,#6429b7);color:#fff;box-shadow:0 5px 18px #9d4eff55;font-weight:950;font-style:italic}
+.zaya-logo-mark{font-size:24px;text-shadow:0 0 12px #ff8bd4}
+.oct o-content{color:#fbf8ff}
+.eyebrow{color:#d0b5ff}
+.welcome-row h1 em{color:#e5baff}
+.welcome-row p,.page-intro p{color:#c1b4d2}
+.mascot.zaya-mascot{width:112px;height:112px;border-radius:34px;background:radial-gradient(circle at 35% 25%,#ff9be1,#a34df1 48%,#4b247e);display:grid;place-items:center;color:#fff;font-size:66px;font-weight:950;font-style:italic;position:relative;box-shadow:0 12px 32px #a64eff44,inset 0 0 0 2px #ffffff55;transform:rotate(3deg)}
+.zaya-mascot-mark{text-shadow:0 3px 0 #57268c,0 0 22px #fff}
+.zaya-mascot .zaya-hi{position:absolute;right:-8px;top:-10px;background:#fff0fb;color:#6630a4;border:1px solid #ffb7e7;border-radius:20px;padding:6px 10px;font-size:10px;font-style:normal;white-space:nowrap;box-shadow:0 4px 14px #0003}
+.zaya-mascot i{position:absolute;bottom:8px;right:10px;color:#ffb2e5;font-size:25px;font-style:normal}
+.daily-card{border-color:#7450aa;background:linear-gradient(110deg,#392254,#241a36);box-shadow:0 8px 26px #09051155}
+.daily-icon{background:#5a3483;color:#f5c6ff}
+.thin-progress i,.lesson-progress i{background:linear-gradient(90deg,#8c5cf6,#f078cf)}
+.stat-tile,.lesson-tile,.embedded-vocab,.octo-chat-card,.friends-empty{background:#211832;border-color:#49345f}
+.stat-tile svg{color:#d3a8ff}
+.section-title>button{color:#d3a8ff}
+.level-pills button{background:#261a38;border-color:#594276;color:#d2c4e3}
+.level-pills button.chosen{background:linear-gradient(120deg,#7652d6,#a34ed0);border-color:#d6b4ff;color:#fff;box-shadow:0 4px 16px #8d5cf555}
+.lesson-symbol,.lesson-go,.octo-avatar{background:#38234f;color:#e8caff}
+.lesson-tile:hover{border-color:#b17af5;box-shadow:0 8px 22px #08041155}
+.bottom-nav{background:#170f24ed;border-top:1px solid #65458a;backdrop-filter:blur(20px)}
+.bottom-nav button.active{color:#f0c8ff;background:#38204f}
+.flash-card{border-color:#9b6ad0;background:radial-gradient(circle at 50% 35%,#563678,#261832 70%);box-shadow:0 14px 34px #08041155}
+.flash-card.is-flipped{background:radial-gradient(circle at 50% 35%,#4a3765,#20202f 70%);border-color:#bd9be9}
+.purple-btn{background:linear-gradient(120deg,#7652d6,#a34ed0);box-shadow:0 5px 15px #8d5cf533}
+.outline-btn{background:#2b1e3b;border-color:#654a80;color:#e5d5fa}
+.meaning-option{background:#2b1e3b;border-color:#60477b}
+.meaning-option.selected,.meaning-option:hover{background:#493064;border-color:#c18bff;color:#fff}
+.story-cover{background:linear-gradient(145deg,#4e2b75,#c65b9b)}
+.cover-1{background:linear-gradient(145deg,#30245f,#9b5cae)}
+.cover-2{background:linear-gradient(145deg,#573a88,#d18cb4)}
+.cover-3{background:linear-gradient(145deg,#3d315f,#a86a9e)}
