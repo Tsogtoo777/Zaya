@@ -48,6 +48,38 @@ const a0Lessons: Lesson[] = a0LessonSpecs.map(([id,title,subtitle,count]) => {
  const group = a0Source.slice(a0Offset,a0Offset+count); a0Offset += count;
  return {id,level:"A0" as Level,title,subtitle,words:group.map(w=>({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))};
 });
+const a0SentenceLessons: Lesson[] = [
+ {id:"a0-sentence-am",level:"A0",title:"I am… · Өөрийгөө танилцуулах",subtitle:"I am · Би … байна",words:[
+  {en:"I am happy.",mn:"Би баяртай байна.",ipa:"/aɪ æm ˈhæpi/",example:"I + am + тэмдэг нэр. Өөрийн мэдрэмж, байдлаа хэлнэ.",translation:"Би баяртай байна."},
+  {en:"I am a student.",mn:"Би сурагч.",ipa:"/aɪ æm ə ˈstjuːdənt/",example:"I am + a/an + мэргэжил эсвэл хүн.",translation:"Би сурагч."},
+  {en:"I am ready.",mn:"Би бэлэн байна.",ipa:"/aɪ æm ˈredi/",example:"I am + тэмдэг нэр.",translation:"Би бэлэн байна."},
+  {en:"I am from Mongolia.",mn:"Би Монголоос ирсэн.",ipa:"/aɪ æm frəm mɒŋˈɡəʊliə/",example:"I am from + улс/хот.",translation:"Би Монголоос ирсэн."}
+ ]},
+ {id:"a0-sentence-this",level:"A0",title:"This is… · Юмсыг нэрлэх",subtitle:"This is · Энэ бол",words:[
+  {en:"This is a book.",mn:"Энэ бол ном.",ipa:"/ðɪs ɪz ə bʊk/",example:"This is + a/an + ганц тооны нэр үг.",translation:"Энэ бол ном."},
+  {en:"This is my bag.",mn:"Энэ миний цүнх.",ipa:"/ðɪs ɪz maɪ bæɡ/",example:"This is + my + миний зүйл.",translation:"Энэ миний цүнх."},
+  {en:"This is a red pen.",mn:"Энэ бол улаан үзэг.",ipa:"/ðɪs ɪz ə red pen/",example:"This is + a + өнгө + нэр үг.",translation:"Энэ бол улаан үзэг."},
+  {en:"This is my house.",mn:"Энэ бол миний гэр.",ipa:"/ðɪs ɪz maɪ haʊs/",example:"my нь миний гэсэн утгатай.",translation:"Энэ бол миний гэр."}
+ ]},
+ {id:"a0-sentence-have",level:"A0",title:"I have… · Надад байгаа зүйл",subtitle:"I have · Надад … байна",words:[
+  {en:"I have a pen.",mn:"Надад үзэг байна.",ipa:"/aɪ hæv ə pen/",example:"I have + a/an + ганц тооны зүйл.",translation:"Надад үзэг байна."},
+  {en:"I have a book.",mn:"Надад ном байна.",ipa:"/aɪ hæv ə bʊk/",example:"I have + нэр үг.",translation:"Надад ном байна."},
+  {en:"I have two books.",mn:"Надад хоёр ном байна.",ipa:"/aɪ hæv tuː bʊks/",example:"I have + тоо + олон тооны нэр үг.",translation:"Надад хоёр ном байна."},
+  {en:"I have a family.",mn:"Би гэр бүлтэй.",ipa:"/aɪ hæv ə ˈfæməli/",example:"have нь эзэмшил, байгаа зүйлийг илэрхийлнэ.",translation:"Би гэр бүлтэй."}
+ ]},
+ {id:"a0-sentence-like",level:"A0",title:"I like… · Дуртай зүйлээ хэлэх",subtitle:"I like · Би …-д дуртай",words:[
+  {en:"I like apples.",mn:"Би алиманд дуртай.",ipa:"/aɪ laɪk ˈæplz/",example:"I like + дуртай зүйл.",translation:"Би алиманд дуртай."},
+  {en:"I like music.",mn:"Би хөгжимд дуртай.",ipa:"/aɪ laɪk ˈmjuːzɪk/",example:"I like + нэр үг.",translation:"Би хөгжимд дуртай."},
+  {en:"I like English.",mn:"Би англи хэлэнд дуртай.",ipa:"/aɪ laɪk ˈɪŋɡlɪʃ/",example:"I like + хичээл, хэл, зүйл.",translation:"Би англи хэлэнд дуртай."},
+  {en:"I like my school.",mn:"Би сургуульдаа дуртай.",ipa:"/aɪ laɪk maɪ skuːl/",example:"my нь миний гэсэн утгатай.",translation:"Би сургуульдаа дуртай."}
+ ]},
+ {id:"a0-sentence-it",level:"A0",title:"It is… · Өнгө ба шинж",subtitle:"It is · Энэ … байна",words:[
+  {en:"It is red.",mn:"Энэ улаан байна.",ipa:"/ɪt ɪz red/",example:"It is + тэмдэг нэр.",translation:"Энэ улаан байна."},
+  {en:"It is big.",mn:"Энэ том байна.",ipa:"/ɪt ɪz bɪɡ/",example:"It is + хэмжээ, шинж.",translation:"Энэ том байна."},
+  {en:"It is small.",mn:"Энэ жижиг байна.",ipa:"/ɪt ɪz smɔːl/",example:"It is + тэмдэг нэр.",translation:"Энэ жижиг байна."},
+  {en:"It is a dog.",mn:"Энэ нохой байна.",ipa:"/ɪt ɪz ə dɒɡ/",example:"It is + a/an + амьтан эсвэл зүйл.",translation:"Энэ нохой байна."}
+ ]}
+];
 const a1LessonTitles = ["Мэндчилгээ ба харилцаа","Гэр бүл ба хүмүүс","Гэр орон ба эд зүйлс","Өдөр тутмын амьдрал","Хоол, уух зүйл","Цаг хугацаа ба хуваарь","Хот, газар ба чиглэл","Аялал ба тээвэр","Өнгө, хэмжээ ба шинж","Үйлдэл ба чадвар","Байгаль ба амьтад","Холимог бататгал"];
 const a1Source = vocabularyWords.filter(w => w.level === "A1");
 const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}, (_, index) => ({
@@ -57,7 +89,7 @@ const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}
  subtitle: `A1 · Багц ${index + 1} · ${Math.min(10, a1Source.length - index * 10)} үг`,
  words: a1Source.slice(index * 10, (index + 1) * 10).map(w => ({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))
 }));
-const lessons: Lesson[] = [...a0Lessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
+const lessons: Lesson[] = [...a0Lessons, ...a0SentenceLessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
 const levels:Level[]=["A0","A1","A2","B1","B2","C1"];
 const stories=[{title:"Нар жаргах хүртэл",en:"Until the Sun Goes Down",level:"A2",chapters:9,desc:"Хоёр найзын нэг өдрийн аялал, нөхөрлөлийн тухай богино өгүүллэг.",time:"12–15 мин",cover:"🌅"},{title:"Нэг хуудасны дараа",en:"After One Page",level:"A2",chapters:9,desc:"Ном унших дургүй нэгэн залуугийн сонирхол хэрхэн өөрчлөгдөх тухай.",time:"9–11 мин",cover:"📖"},{title:"Эвхсэн захтай малгай",en:"A Cap with a Folded Edge",level:"A2",chapters:7,desc:"Ах дүү хоёрын хөгжилтэй адал явдал.",time:"9–11 мин",cover:"🧢"},{title:"Гутлын эгнээ",en:"A Line of Shoes",level:"A2",chapters:7,desc:"Гэр бүл, өдөр тутмын амьдралын тухай дулаан түүх.",time:"9–11 мин",cover:"👟"}];
 const readProgress=()=>{try{return JSON.parse(localStorage.getItem("zaya-progress")||'{"xp":0,"done":[],"streak":1}')}catch{return{xp:0,done:[],streak:1}}};
