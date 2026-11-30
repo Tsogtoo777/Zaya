@@ -147,6 +147,34 @@ const a1GrammarLessons: Lesson[] = [
   {en:"The school is near my home.",mn:"Сургууль миний гэрийн ойролцоо байдаг.",ipa:"/ðə skuːl ɪz nɪə maɪ həʊm/",example:"near = ойролцоо.",translation:"Сургууль миний гэрийн ойролцоо байдаг."}
  ]}
 ];
+const a1ConversationLessons: Lesson[] = [
+ {id:"a1-roleplay-cafe",level:"A1",title:"Дүрд тоглох · Кафед",subtitle:"Захиалга өгөх богино яриа",words:[
+  {en:"Hello! A table for two, please.",mn:"Сайн байна уу! Хоёр хүний ширээ авъя.",ipa:"/həˈləʊ ə ˈteɪbl fə tuː pliːz/",example:"A: Hello! A table for two, please. — B: Of course.",translation:"Сайн байна уу! Хоёр хүний ширээ авъя."},
+  {en:"Can I see the menu, please?",mn:"Цэсийг үзэж болох уу?",ipa:"/kæn aɪ siː ðə ˈmenjuː pliːz/",example:"Can I + үйл үг? Эелдгээр хүсэлт гаргана.",translation:"Цэсийг үзэж болох уу?"},
+  {en:"I would like a coffee.",mn:"Би кофе авмаар байна.",ipa:"/aɪ wʊd laɪk ə ˈkɒfi/",example:"I would like… нь захиалга өгөх эелдэг хэллэг.",translation:"Би кофе авмаар байна."},
+  {en:"How much is it?",mn:"Энэ хэд вэ?",ipa:"/haʊ mʌtʃ ɪz ɪt/",example:"Үнэ асуухдаа How much is it? гэж хэлнэ.",translation:"Энэ хэд вэ?"},
+  {en:"Thank you. Have a nice day!",mn:"Баярлалаа. Өдрийг сайхан өнгөрүүлээрэй!",ipa:"/θæŋk juː hæv ə naɪs deɪ/",example:"Яриаг эелдгээр дуусгана.",translation:"Баярлалаа. Өдрийг сайхан өнгөрүүлээрэй!"}
+ ]},
+ {id:"a1-roleplay-work",level:"A1",title:"Дүрд тоглох · Ажил дээр",subtitle:"Мэндлэх, тусламж хүсэх",words:[
+  {en:"Good morning. How are you?",mn:"Өглөөний мэнд. Сайн уу?",ipa:"/ɡʊd ˈmɔːnɪŋ haʊ ɑː juː/",example:"Өглөө уулзахдаа хэрэглэнэ.",translation:"Өглөөний мэнд. Сайн уу?"},
+  {en:"I'm fine, thank you.",mn:"Би сайн, баярлалаа.",ipa:"/aɪm faɪn θæŋk juː/",example:"I'm = I am. Биеийн байдлаа хэлнэ.",translation:"Би сайн, баярлалаа."},
+  {en:"Could you help me, please?",mn:"Надад тусалж болох уу?",ipa:"/kʊd juː help miː pliːz/",example:"Could you…? нь эелдэг хүсэлт.",translation:"Надад тусалж болох уу?"},
+  {en:"I don't understand.",mn:"Би ойлгохгүй байна.",ipa:"/aɪ dəʊnt ˌʌndəˈstænd/",example:"I don't + үйл үгийн үндсэн хэлбэр.",translation:"Би ойлгохгүй байна."},
+  {en:"Could you repeat that?",mn:"Дахин хэлж өгнө үү?",ipa:"/kʊd juː rɪˈpiːt ðæt/",example:"Ойлгоогүй үед дахин хэлүүлэх эелдэг хэллэг.",translation:"Дахин хэлж өгнө үү?"}
+ ]},
+ {id:"a1-placement-check",level:"A1",title:"A1 түвшинд бэлэн үү?",subtitle:"Суурь мэдлэгийн сорил",words:[
+  {en:"She is my sister.",mn:"Тэр миний эгч.",ipa:"/ʃiː ɪz maɪ ˈsɪstə/",example:"She → is.",translation:"Тэр миний эгч."},
+  {en:"I have an orange.",mn:"Надад жүрж байна.",ipa:"/aɪ hæv ən ˈɒrɪndʒ/",example:"an нь эгшиг авиагаар эхэлсэн үгийн өмнө.",translation:"Надад жүрж байна."},
+  {en:"He works every day.",mn:"Тэр өдөр бүр ажилладаг.",ipa:"/hiː wɜːks ˈevri deɪ/",example:"He / She / It үед үйл үгэнд -s нэмнэ.",translation:"Тэр өдөр бүр ажилладаг."},
+  {en:"I can swim.",mn:"Би сэлж чадна.",ipa:"/aɪ kæn swɪm/",example:"can + үндсэн үйл үг.",translation:"Би сэлж чадна."},
+  {en:"The bag is under the table.",mn:"Цүнх ширээний доор байна.",ipa:"/ðə bæɡ ɪz ˈʌndə ðə ˈteɪbl/",example:"under = доор.",translation:"Цүнх ширээний доор байна."},
+  {en:"Do you speak English?",mn:"Чи англиар ярьдаг уу?",ipa:"/duː juː spiːk ˈɪŋɡlɪʃ/",example:"Do + you + үндсэн үйл үг?",translation:"Чи англиар ярьдаг уу?"},
+  {en:"I don't like coffee.",mn:"Би кофенд дургүй.",ipa:"/aɪ dəʊnt laɪk ˈkɒfi/",example:"don't = do not.",translation:"Би кофенд дургүй."},
+  {en:"Can you help me?",mn:"Чи надад тусалж чадах уу?",ipa:"/kæn juː help miː/",example:"Can + эзэн бие + үйл үг?",translation:"Чи надад тусалж чадах уу?"},
+  {en:"We are friends.",mn:"Бид найзууд.",ipa:"/wiː ɑː frendz/",example:"We → are.",translation:"Бид найзууд."},
+  {en:"I would like some water.",mn:"Би ус авмаар байна.",ipa:"/aɪ wʊd laɪk sʌm ˈwɔːtə/",example:"I would like… эелдэг хүсэлт.",translation:"Би ус авмаар байна."}
+ ]}
+];
 const a1LessonTitles = ["Мэндчилгээ ба харилцаа","Гэр бүл ба хүмүүс","Гэр орон ба эд зүйлс","Өдөр тутмын амьдрал","Хоол, уух зүйл","Цаг хугацаа ба хуваарь","Хот, газар ба чиглэл","Аялал ба тээвэр","Өнгө, хэмжээ ба шинж","Үйлдэл ба чадвар","Байгаль ба амьтад","Холимог бататгал"];
 const a1Source = vocabularyWords.filter(w => w.level === "A1");
 const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}, (_, index) => ({
@@ -156,7 +184,7 @@ const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}
  subtitle: `A1 · Багц ${index + 1} · ${Math.min(10, a1Source.length - index * 10)} үг`,
  words: a1Source.slice(index * 10, (index + 1) * 10).map(w => ({en:w.en,mn:w.mn,ipa:w.ipa,example:w.example,translation:w.translation,pos:w.pos}))
 }));
-const lessons: Lesson[] = [...a0Lessons, ...a0SentenceLessons, ...a1GrammarLessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
+const lessons: Lesson[] = [...a0Lessons, ...a0SentenceLessons, ...a1GrammarLessons, ...a1ConversationLessons, ...a1Lessons, ...curatedLessons.filter(l => l.level !== "A1")];
 const levels:Level[]=["A0","A1","A2","B1","B2","C1"];
 const stories=[{title:"Нар жаргах хүртэл",en:"Until the Sun Goes Down",level:"A2",chapters:9,desc:"Хоёр найзын нэг өдрийн аялал, нөхөрлөлийн тухай богино өгүүллэг.",time:"12–15 мин",cover:"🌅"},{title:"Нэг хуудасны дараа",en:"After One Page",level:"A2",chapters:9,desc:"Ном унших дургүй нэгэн залуугийн сонирхол хэрхэн өөрчлөгдөх тухай.",time:"9–11 мин",cover:"📖"},{title:"Эвхсэн захтай малгай",en:"A Cap with a Folded Edge",level:"A2",chapters:7,desc:"Ах дүү хоёрын хөгжилтэй адал явдал.",time:"9–11 мин",cover:"🧢"},{title:"Гутлын эгнээ",en:"A Line of Shoes",level:"A2",chapters:7,desc:"Гэр бүл, өдөр тутмын амьдралын тухай дулаан түүх.",time:"9–11 мин",cover:"👟"}];
 const readProgress=()=>{try{return JSON.parse(localStorage.getItem("zaya-progress")||'{"xp":0,"done":[],"streak":1}')}catch{return{xp:0,done:[],streak:1}}};
