@@ -16,3 +16,17 @@
 .meaning-option.selected{border-color:#a78bfa;background:#392d4a;color:#e3d7ff;box-shadow:0 0 0 2px #a78bfa22}
 .orange-btn:disabled{opacity:.45;cursor:not-allowed}
 @media(max-width:380px){.meaning-options{grid-template-columns:1fr}.meaning-option{min-height:52px}}
+
+/* Lesson completion and targeted review */
+.lesson-result{max-width:560px;margin:28px auto;padding:26px 20px;text-align:center;border:1px solid #40364d;border-radius:22px;background:linear-gradient(145deg,#292331,#201e28)}
+.result-mascot{font-size:52px;margin-bottom:8px}
+.lesson-result h1{margin:8px 0;font-size:26px}
+.lesson-result>p{color:#b9b2c4}
+.result-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:22px 0}
+.result-stats>div{padding:14px 6px;border:1px solid #443b50;border-radius:14px;background:#292631}
+.result-stats b,.result-stats small{display:block}
+.result-stats b{font-size:18px;color:#e8d9ff}
+.result-stats small{font-size:11px;color:#aaa2b5;margin-top:5px}
+.mistake-review{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0}
+.mistake-review>b{width:100%;margin-bottom:4px}
+.mistake-review span{padding:7px 11px;border-radius:20px;background:#49313b;color:#ffd7e1;font-size:13px}
