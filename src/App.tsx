@@ -79,7 +79,41 @@ const a0SentenceLessons: Lesson[] = [
   {en:"It is small.",mn:"Энэ жижиг байна.",ipa:"/ɪt ɪz smɔːl/",example:"It is + тэмдэг нэр.",translation:"Энэ жижиг байна."},
   {en:"It is a dog.",mn:"Энэ нохой байна.",ipa:"/ɪt ɪz ə dɒɡ/",example:"It is + a/an + амьтан эсвэл зүйл.",translation:"Энэ нохой байна."}
  ]}
-];
+,
+ {id:"a0-sentence-questions",level:"A0",title:"Асуулт асууж суръя",subtitle:"Are you…? · Do you…?",words:[
+  {en:"Are you happy?",mn:"Чи баяртай байна уу?",ipa:"/ɑː juː ˈhæpi/",example:"Are + you + тэмдэг нэр? be үйл үгээр асуулт үүсгэхдээ are-г урд нь тавина.",translation:"Чи баяртай байна уу?"},
+  {en:"Are you ready?",mn:"Чи бэлэн үү?",ipa:"/ɑː juː ˈredi/",example:"Are you + тэмдэг нэр?",translation:"Чи бэлэн үү?"},
+  {en:"Is this a book?",mn:"Энэ ном уу?",ipa:"/ɪz ðɪs ə bʊk/",example:"Is + this + нэр үг? This is өгүүлбэрийг асуулт болгохдоо is-г урд нь тавина.",translation:"Энэ ном уу?"},
+  {en:"Do you like music?",mn:"Чи хөгжимд дуртай юу?",ipa:"/duː juː laɪk ˈmjuːzɪk/",example:"Do + you + үйл үг? like-ийн өмнө do орно.",translation:"Чи хөгжимд дуртай юу?"},
+  {en:"Do you speak English?",mn:"Чи англиар ярьдаг уу?",ipa:"/duː juː spiːk ˈɪŋɡlɪʃ/",example:"Do you + үндсэн үйл үг?",translation:"Чи англиар ярьдаг уу?"},
+  {en:"What is your name?",mn:"Чиний нэр хэн бэ?",ipa:"/wɒt ɪz jɔː neɪm/",example:"What is + нэр үг? Нэр асуухдаа хэрэглэнэ.",translation:"Чиний нэр хэн бэ?"}
+ ]},
+ {id:"a0-sentence-negative",level:"A0",title:"Үгүйсгэж хэлэх",subtitle:"I am not… · I do not…",words:[
+  {en:"I am not tired.",mn:"Би ядарсан биш.",ipa:"/aɪ æm nɒt ˈtaɪəd/",example:"I am not + тэмдэг нэр. not нь үгүйсгэнэ.",translation:"Би ядарсан биш."},
+  {en:"I am not a teacher.",mn:"Би багш биш.",ipa:"/aɪ æm nɒt ə ˈtiːtʃə/",example:"am not + a/an + мэргэжил.",translation:"Би багш биш."},
+  {en:"This is not red.",mn:"Энэ улаан биш.",ipa:"/ðɪs ɪz nɒt red/",example:"This is not + тэмдэг нэр.",translation:"Энэ улаан биш."},
+  {en:"I do not like tea.",mn:"Би цайнд дургүй.",ipa:"/aɪ duː nɒt laɪk tiː/",example:"I do not + үндсэн үйл үг. do not = don't.",translation:"Би цайнд дургүй."},
+  {en:"I do not have a car.",mn:"Надад машин байхгүй.",ipa:"/aɪ duː nɒt hæv ə kɑː/",example:"do not-ийн дараа have хэвээрээ үндсэн хэлбэрээр байна.",translation:"Надад машин байхгүй."},
+  {en:"I do not speak French.",mn:"Би францаар ярьдаггүй.",ipa:"/aɪ duː nɒt spiːk frentʃ/",example:"do not + speak. Үндсэн үйл үгэнд -s нэмэхгүй.",translation:"Би францаар ярьдаггүй."}
+ ]},
+ {id:"a0-sentence-dialogue",level:"A0",title:"Анхны яриа",subtitle:"Hello · My name is…",words:[
+  {en:"Hello!",mn:"Сайн уу!",ipa:"/həˈləʊ/",example:"A: Hello! B: Hello!",translation:"Сайн уу!"},
+  {en:"What is your name?",mn:"Чиний нэр хэн бэ?",ipa:"/wɒt ɪz jɔː neɪm/",example:"Нөгөө хүний нэрийг асууна.",translation:"Чиний нэр хэн бэ?"},
+  {en:"My name is Sara.",mn:"Намайг Сара гэдэг.",ipa:"/maɪ neɪm ɪz ˈsɑːrə/",example:"My name is + нэр.",translation:"Намайг Сара гэдэг."},
+  {en:"Nice to meet you.",mn:"Танилцсандаа таатай байна.",ipa:"/naɪs tə miːt juː/",example:"Анх уулзахдаа хэлдэг эелдэг хэллэг.",translation:"Танилцсандаа таатай байна."},
+  {en:"Where are you from?",mn:"Чи хаанаас ирсэн бэ?",ipa:"/weə ɑː juː frɒm/",example:"Where are you from? гэж гарал, ирсэн газрыг асууна.",translation:"Чи хаанаас ирсэн бэ?"},
+  {en:"I am from Mongolia.",mn:"Би Монголоос ирсэн.",ipa:"/aɪ æm frəm mɒŋˈɡəʊliə/",example:"I am from + улс эсвэл хот.",translation:"Би Монголоос ирсэн."}
+ ]},
+ {id:"a0-final-test",level:"A0",title:"A0 түвшний төгсгөлийн шалгалт",subtitle:"Сурсан зүйлээ шалгая",words:[
+  {en:"I am a student.",mn:"Би сурагч.",ipa:"/aɪ æm ə ˈstjuːdənt/",example:"I am + a/an + хүн, мэргэжил.",translation:"Би сурагч."},
+  {en:"This is a book.",mn:"Энэ бол ном.",ipa:"/ðɪs ɪz ə bʊk/",example:"This is + a/an + нэр үг.",translation:"Энэ бол ном."},
+  {en:"I have two books.",mn:"Надад хоёр ном байна.",ipa:"/aɪ hæv tuː bʊks/",example:"I have + тоо + олон тооны нэр үг.",translation:"Надад хоёр ном байна."},
+  {en:"I like apples.",mn:"Би алиманд дуртай.",ipa:"/aɪ laɪk ˈæplz/",example:"I like + дуртай зүйл.",translation:"Би алиманд дуртай."},
+  {en:"Are you ready?",mn:"Чи бэлэн үү?",ipa:"/ɑː juː ˈredi/",example:"Асуултад are-г you-ийн өмнө тавина.",translation:"Чи бэлэн үү?"},
+  {en:"I am not tired.",mn:"Би ядарсан биш.",ipa:"/aɪ æm nɒt ˈtaɪəd/",example:"Үгүйсгэлд not хэрэглэнэ.",translation:"Би ядарсан биш."},
+  {en:"Do you like music?",mn:"Чи хөгжимд дуртай юу?",ipa:"/duː juː laɪk ˈmjuːzɪk/",example:"Do + you + үндсэн үйл үг?",translation:"Чи хөгжимд дуртай юу?"},
+  {en:"I am from Mongolia.",mn:"Би Монголоос ирсэн.",ipa:"/aɪ æm frəm mɒŋˈɡəʊliə/",example:"I am from + улс.",translation:"Би Монголоос ирсэн."}
+ ]}];
 const a1LessonTitles = ["Мэндчилгээ ба харилцаа","Гэр бүл ба хүмүүс","Гэр орон ба эд зүйлс","Өдөр тутмын амьдрал","Хоол, уух зүйл","Цаг хугацаа ба хуваарь","Хот, газар ба чиглэл","Аялал ба тээвэр","Өнгө, хэмжээ ба шинж","Үйлдэл ба чадвар","Байгаль ба амьтад","Холимог бататгал"];
 const a1Source = vocabularyWords.filter(w => w.level === "A1");
 const a1Lessons: Lesson[] = Array.from({length: Math.ceil(a1Source.length / 10)}, (_, index) => ({
