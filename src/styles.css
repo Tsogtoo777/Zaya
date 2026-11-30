@@ -38,3 +38,12 @@
 .practice-picture{max-width:260px;min-height:140px;margin:14px auto 18px}
 .practice-picture .a0-picture-emoji{font-size:66px}
 .practice-picture .a0-picture-symbol{font-size:44px}
+
+
+/* A0 sentence word-order builder */
+.word-order-answer{min-height:62px;margin:18px 0 14px;padding:15px;border:1px dashed #7965a5;border-radius:14px;background:#17151d;color:#f7f3ff;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;text-align:center;font-size:18px;font-weight:800;line-height:1.5}
+.word-order-answer span{color:#8f899a;font-size:13px;font-weight:500}
+.word-order-options{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:12px 0 16px}
+.word-chip{min-width:48px;padding:12px 15px;border:1px solid #62527e;border-radius:12px;background:#30283d;color:#eee5ff;font-size:15px;font-weight:800;cursor:pointer}
+.word-chip:disabled{opacity:.45;cursor:not-allowed}
+.word-order-options+.outline-btn{margin-top:6px}
