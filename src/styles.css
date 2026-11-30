@@ -30,3 +30,11 @@
 .mistake-review{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0}
 .mistake-review>b{width:100%;margin-bottom:4px}
 .mistake-review span{padding:7px 11px;border-radius:20px;background:#49313b;color:#ffd7e1;font-size:13px}
+
+/* A0 illustrated vocabulary and picture quiz */
+.a0-picture{min-height:154px;margin:18px auto 12px;padding:18px;border:1px solid #51445f;border-radius:22px;background:linear-gradient(145deg,#342b42,#24212c);display:flex;align-items:center;justify-content:center;gap:14px;box-shadow:inset 0 1px 0 #ffffff12;overflow:hidden}
+.a0-picture-emoji{font-size:76px;line-height:1;filter:drop-shadow(0 8px 10px #0005)}
+.a0-picture-symbol{font-size:52px;letter-spacing:-2px;color:#fff;text-shadow:0 3px 12px #0008}
+.practice-picture{max-width:260px;min-height:140px;margin:14px auto 18px}
+.practice-picture .a0-picture-emoji{font-size:66px}
+.practice-picture .a0-picture-symbol{font-size:44px}
