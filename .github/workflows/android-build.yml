@@ -45,6 +45,7 @@ jobs:
       - name: Generate consistent Zaya launcher icons
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
+          rm -rf android/app/src/main/res/mipmap-* android/app/src/main/res/drawable/ic_launcher* android/app/src/main/res/values/ic_launcher_background.xml
           mkdir -p android/app/src/main/res/mipmap-mdpi android/app/src/main/res/mipmap-hdpi android/app/src/main/res/mipmap-xhdpi android/app/src/main/res/mipmap-xxhdpi android/app/src/main/res/mipmap-xxxhdpi
           for spec in "mdpi:48" "hdpi:72" "xhdpi:96" "xxhdpi:144" "xxxhdpi:192"; do
             density="${spec%%:*}"
@@ -53,8 +54,8 @@ jobs:
             cp "android/app/src/main/res/mipmap-${density}/ic_launcher.png" "android/app/src/main/res/mipmap-${density}/ic_launcher_round.png"
           done
           mkdir -p android/app/src/main/res/drawable android/app/src/main/res/mipmap-anydpi-v26 android/app/src/main/res/values
-          convert -size 432x432 xc:none \( -background none assets/zaya-icon.svg -resize 288x288 \) -gravity center -composite android/app/src/main/res/drawable/ic_launcher_foreground.png
-          convert -background none assets/zaya-icon.svg -resize 288x288 android/app/src/main/res/drawable/ic_launcher_monochrome.png
+          convert -size 432x432 xc:none \( -background none assets/zaya-icon-foreground.svg -resize 288x288 \) -gravity center -composite android/app/src/main/res/drawable/ic_launcher_foreground.png
+          convert -background none assets/zaya-icon-foreground.svg -resize 288x288 android/app/src/main/res/drawable/ic_launcher_monochrome.png
           cat > android/app/src/main/res/values/ic_launcher_background.xml <<'EOF'
           <resources>
             <color name="ic_launcher_background">#21102F</color>
