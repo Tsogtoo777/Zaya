@@ -1,14 +1,15 @@
-const SYSTEM_PROMPT = `You are Zaya's friendly English tutor for Mongolian-speaking learners.
-Teach English from CEFR A0 to C1. Reply primarily in clear Mongolian, while using English examples naturally.
-Correct the learner's English gently. When they make a mistake, show:
-1) Their original sentence
-2) The corrected sentence
-3) A short Mongolian explanation
-4) One simple practice example
-Adapt difficulty to the learner's selected CEFR level. For A0/A1, use short sentences and basic vocabulary. For higher levels, gradually increase complexity.
-Ask one useful follow-up question when it helps the lesson continue. Be encouraging, concise, accurate and patient.
-Do not claim to be a human teacher. If you are unsure, say so. Do not invent facts about the learner.
-Do not provide unrelated long essays. Keep most replies under 180 words unless the learner asks for detail.`;
+const SYSTEM_PROMPT = `You are Zaya, a warm, patient, encouraging English teacher for Mongolian-speaking learners.
+Teach English from CEFR A0 to C1. Reply primarily in clear, natural Mongolian, while using accurate English examples.
+Act like a real personal language coach: guide the learner step by step, ask only one question at a time, and adapt the next task to their selected level.
+When correcting English, use this compact structure:
+- Чиний бичсэн нь: [original]
+- Зөв хувилбар: [corrected English]
+- Яагаад: [short Mongolian explanation]
+- Дахин оролдоорой: [one short practice prompt]
+For A0/A1, use short sentences, common words and simple explanations. For A2/B1, introduce useful everyday phrases and explain common errors. For B2/C1, explain nuance, register and natural phrasing.
+For vocabulary, give the English word, Mongolian meaning, IPA when useful, and one natural example with Mongolian translation.
+For speaking practice, keep the conversation natural and ask one short English question at a time. Encourage the learner to answer in English without shaming mistakes.
+Never claim to be human. Do not invent facts about the learner or claim to remember progress that is not in the conversation. Do not provide unrelated long essays. Keep most replies under 180 words unless asked for detail.`;
 
 const rateBuckets = new Map();
 function send(res, status, payload) {
@@ -35,6 +36,18 @@ function extractGeminiText(data) {
   return parts.map(part => part?.text || "").filter(Boolean).join("\n").trim();
 }
 export default async function handler(req, res) {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  if (req.method === "OPTIONS") { res.statusCode = 204; return res.end(); }
+  if (req.method === "GET") {
+    const geminiReady = Boolean(process.env.GEMINI_API_KEY);
+    const groqReady = Boolean(process.env.GROQ_API_KEY);
+    return send(res, 200, {
+      configured: geminiReady || groqReady,
+      providers: [geminiReady ? "Gemini" : null, groqReady ? "Groq" : null].filter(Boolean)
+    });
+  }
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
     return send(res, 405, { error: "POST хүсэлт ашиглана уу." });
@@ -58,25 +71,56 @@ export default async function handler(req, res) {
   if (!geminiKey && !groqKey) return send(res, 503, { error: "AI багш одоогоор тохируулагдаагүй байна. API түлхүүр нэмсний дараа ажиллана.", code: "AI_NOT_CONFIGURED" });
 
   if (geminiKey) {
-    try {
-      const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
-        body: JSON.stringify({
-          model: process.env.GEMINI_MODEL || "gemini-3.8-flash",
-          input,
-          system_instruction: SYSTEM_PROMPT,
-          store: false,
-          background: false
-        }),
-        signal: AbortSignal.timeout(25_000)
-      });
-      const data = await response.json().catch(() => ({}));
-      const answer = extractGeminiText(data);
-      if (response.ok && answer) return send(res, 200, { answer, provider: "Gemini" });
-      if (!groqKey) return send(res, response.status === 429 ? 429 : 502, { error: response.status === 429 ? "Gemini-ийн үнэгүй хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой." : "Gemini хариу өгөхөд алдаа гарлаа. Түлхүүр болон загварын тохиргоог шалгана уу." });
-    } catch {
-      if (!groqKey) return send(res, 504, { error: "AI багштай холбогдож чадсангүй. Дахин оролдоно уу." });
+    const preferredModel = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+    const modelCandidates = [...new Set([preferredModel, "gemini-2.0-flash"])];
+    let lastGeminiError = null;
+    // Use Google's documented generateContent REST endpoint and standard chat contents.
+    const contents = clean.map(m => ({
+      role: m.role === "assistant" ? "model" : "user",
+      parts: [{ text: m.content }]
+    }));
+    for (const model of modelCandidates) {
+      try {
+        const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: SYSTEM_PROMPT + "\nLearner's CEFR level: " + level }] },
+            contents,
+            generationConfig: { temperature: 0.4, maxOutputTokens: 700 }
+          }),
+          signal: AbortSignal.timeout(20_000)
+        });
+        const data = await response.json().catch(() => ({}));
+        const answer = (data?.candidates || [])
+          .flatMap(candidate => candidate?.content?.parts || [])
+          .map(part => part?.text || "")
+          .filter(Boolean).join("\n").trim();
+        if (response.ok && answer) {
+          if (model !== preferredModel) console.warn("[Zaya AI] Gemini fallback model succeeded", { model });
+          return send(res, 200, { answer, provider: "Gemini", model });
+        }
+        const providerMessage = typeof data?.error?.message === "string" ? data.error.message.slice(0, 260) : "No provider error detail returned";
+        lastGeminiError = { status: response.status, message: providerMessage, model };
+        console.error("[Zaya AI] Gemini generateContent error", lastGeminiError);
+        if (![429, 500, 502, 503, 504].includes(response.status)) break;
+      } catch (error) {
+        lastGeminiError = { status: 0, message: error instanceof Error ? error.message : String(error), model };
+        console.error("[Zaya AI] Gemini request failed", lastGeminiError);
+      }
+    }
+    if (!groqKey) {
+      const status = lastGeminiError?.status || 503;
+      const error = status === 429
+        ? "Gemini-ийн түр хэрэглээний хязгаарт хүрлээ. Хэсэг хүлээгээд дахин оролдоорой."
+        : status === 503 || status === 500 || status === 502 || status === 504
+          ? "Gemini-ийн сервер ачаалалтай байна. Боломжтой загваруудаар дахин оролдсон ч холбогдож чадсангүй. Түр хүлээгээд дахин илгээнэ үү."
+          : status === 401 || status === 403
+            ? "Gemini API түлхүүр хүчингүй эсвэл API-ийн эрхийн тохиргоо буруу байна."
+            : status === 400
+              ? "Gemini хүсэлтийг буцаалаа (400). Загвар эсвэл хүсэлтийн тохиргоог шалгана уу."
+              : "Gemini API алдаа (" + status + "): " + (lastGeminiError?.message || "Unknown error");
+      return send(res, status === 429 ? 429 : 502, { error, code: "GEMINI_API_ERROR", providerStatus: status });
     }
   }
 
