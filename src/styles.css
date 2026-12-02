@@ -238,7 +238,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .tutor-level label{font-size:13px;color:#cfc2df;font-weight:700}
 .tutor-level select{background:#342448;color:#fff;border:1px solid #75539a;border-radius:9px;padding:8px 10px;font-weight:800}
 .tutor-reset{margin-left:auto;display:flex;align-items:center;gap:6px;background:transparent;border:0;color:#cbb4eb;font-size:12px;font-weight:700;padding:8px}
-.tutor-chat{display:flex;flex-direction:column;gap:13px;min-height:260px;max-height:52vh;overflow-y:auto;padding:14px 4px}
+.tutor-chat{display:flex;flex-direction:column;gap:13px;min-height:180px;max-height:none;overflow:visible;padding:14px 4px}
 .tutor-message{display:flex;align-items:flex-start;gap:9px;max-width:94%}
 .tutor-message.user{align-self:flex-end;flex-direction:row-reverse}
 .tutor-message-avatar{width:31px;height:31px;flex:0 0 31px;border-radius:11px;display:grid;place-items:center;background:#3b2852;color:#dfc8ff}
@@ -246,10 +246,10 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .tutor-bubble{padding:11px 13px;border-radius:4px 15px 15px 15px;background:#211832;border:1px solid #49345f;min-width:0}
 .tutor-message.user .tutor-bubble{border-radius:15px 4px 15px 15px;background:#39254e;border-color:#654783}
 .tutor-bubble small{font-size:9px;letter-spacing:1px;color:#c3a6e9;font-weight:900}
-.tutor-bubble p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.65;color:#f4eefb}
+.tutor-bubble p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.75;color:#f4eefb}
 .tutor-thinking{color:#c4a9eb!important;animation:tutorPulse 1.2s ease-in-out infinite alternate}
 @keyframes tutorPulse{from{opacity:.5}to{opacity:1}}
-.tutor-error{padding:11px 13px;border-radius:12px;background:#512b3a;border:1px solid #9d5067;color:#ffd8e1;font-size:13px;line-height:1.5}
+.tutor-error{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:11px 13px;border-radius:12px;background:#512b3a;border:1px solid #9d5067;color:#ffd8e1;font-size:13px;line-height:1.5}.tutor-error button{border:1px solid #d58aa0;border-radius:9px;background:#6b354b;color:#fff;padding:7px 11px;font-weight:700;font-size:12px}.tutor-error button:disabled{opacity:.5}
 .tutor-starters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
 .tutor-starters>b{width:100%;font-size:12px;color:#cbb9df;margin-bottom:2px}
 .tutor-starters button{border:1px solid #654a80;background:#2b1e3b;color:#e9ddf8;border-radius:18px;padding:9px 12px;font-size:12px;text-align:left}
@@ -260,7 +260,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .tutor-compose .purple-btn{width:46px;height:46px;min-width:46px;padding:0;display:grid;place-items:center;border:0;border-radius:13px;color:#fff}
 .tutor-compose .purple-btn:disabled{opacity:.45;cursor:not-allowed}
 .tutor-disclaimer{font-size:10px;line-height:1.55;color:#9e91ad;margin:10px 4px}
-@media(max-width:480px){.tutor-page{padding:5px 0 20px}.tutor-chat{max-height:48vh;min-height:230px}.tutor-level{padding:10px}.tutor-heading{gap:10px}.tutor-heading p{font-size:12px}.tutor-message{max-width:98%}}
+@media(max-width:480px){.tutor-page{padding:5px 0 20px}.tutor-chat{max-height:none;min-height:180px}.tutor-level{padding:10px}.tutor-heading{gap:10px}.tutor-heading p{font-size:12px}.tutor-message{max-width:98%}}
 
 /* Zaya AI tutor experience */
 .tutor-portrait{width:76px;height:76px;flex:0 0 76px;border-radius:23px;overflow:hidden;border:2px solid #9b69d8;background:#2a1d3d;box-shadow:0 8px 24px #8b5cf644}
