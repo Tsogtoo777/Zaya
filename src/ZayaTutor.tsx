@@ -3,7 +3,7 @@ import { Bot, Send, Sparkles, User, RotateCcw, Mic, Volume2, VolumeX, BookOpen, 
 import { zayaMascot } from "./zayaMascot";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
-const TUTOR_API = (import.meta.env.VITE_API_BASE_URL || "").replace(/\\/$/, "");
+const TUTOR_API = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
 const welcome: ChatMessage = {
   role: "assistant",
   content: "Сайн уу! Би Zaya, чиний англи хэлний хувийн багш. 💜\n\nӨнөөдөр хамтдаа бага багаар ахиц гаргая. Англиар ярьж, бичиж болно. Алдаа гаргавал би зөөлөн засаад монголоор тайлбарлана.\n\nЭхлээд өнөөдрийн зорилгоо сонгоорой!"
