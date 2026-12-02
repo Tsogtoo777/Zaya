@@ -3969,7 +3969,7 @@ export default function Vocabulary() {
  const toggle = (word:string)=>setSaved(old=>{const next=old.includes(word)?old.filter(x=>x!==word):[...old,word];try{localStorage.setItem("zaya-bookmarks",JSON.stringify(next))}catch{/* Keep this session usable if storage is blocked. */}window.dispatchEvent(new Event("zaya-bookmarks-changed"));return next;});
  const speak = (word:string)=>{if("speechSynthesis" in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(word);utterance.lang="en-US";speechSynthesis.speak(utterance);}};
  return <section>
-  <div className="page-heading"><small>ҮГИЙН САН · {words.length} ҮГ</small><h1>Өдөр бүр шинэ үг</h1><p>Түвшнээр шүүж, хайж, дуртай үгээ хадгалаарай.</p></div>
+  <div className="page-heading"><small>ҮГИЙН САН · {words.length} ҮГ</small><h1>Үгийн сан</h1><p>Үг хайж, түвшнээр ангилж, дуудлага болон жишээгээр нь сураарай.</p></div>
   <div className="vocab-tools"><label className="vocab-search"><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Англи эсвэл монгол үгээр хайх..."/></label>
    <div className="level-tabs">{["ALL","A0","A1","A2","B1","B2","C1"].map(x=><button key={x} className={level===x?"selected":""} onClick={()=>setLevel(x)}>{x==="ALL"?"Бүгд":x}</button>)}</div>
   </div>
