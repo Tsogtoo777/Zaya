@@ -199,3 +199,18 @@ body{background:#160f25;color:#fbf8ff}
 /* Reusable 3D vocabulary art tiles */
 .object-sprite{width:min(100%,300px);aspect-ratio:1/1;margin:16px auto 20px;border-radius:26px;background-repeat:no-repeat;background-size:400% 400%;background-color:#f5f0ff;box-shadow:0 12px 34px #08031155,inset 0 0 0 1px #ffffff80}
 .object-sprite.practice{width:min(72vw,230px);margin:12px auto 20px;border-radius:22px}
+
+
+/* Mobile lesson player polish: crisp single-object art and safe space above fixed navigation */
+.octo-app{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+.octo-content{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+.lesson-player{margin:8px auto 26px;padding:clamp(18px,4vw,26px)}
+.lesson-player .a0-picture{width:min(100%,420px);min-height:clamp(132px,32vw,190px);margin:18px auto 14px}
+.lesson-player .a0-picture-emoji{font-size:clamp(68px,16vw,104px)}
+.lesson-player .object-sprite{width:min(100%,420px);margin:18px auto 18px}
+@media(max-width:480px){
+ .octo-content{padding-left:15px;padding-right:15px}
+ .lesson-player{margin-top:4px}
+ .lesson-player h1{font-size:clamp(21px,5.8vw,25px);line-height:1.25}
+ .question-word{font-size:clamp(30px,8vw,38px);flex-wrap:wrap}
+}
