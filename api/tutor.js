@@ -36,6 +36,10 @@ function extractGeminiText(data) {
   return parts.map(part => part?.text || "").filter(Boolean).join("\n").trim();
 }
 export default async function handler(req, res) {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  if (req.method === "OPTIONS") { res.statusCode = 204; return res.end(); }
   if (req.method === "GET") {
     const geminiReady = Boolean(process.env.GEMINI_API_KEY);
     const groqReady = Boolean(process.env.GROQ_API_KEY);
