@@ -73,7 +73,7 @@ export default function ZayaTutor() {
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || typeof data.answer !== "string") {
-        throw new Error(data.error || "Zaya AI одоогоор хариу өгөх боломжгүй байна.");
+        throw new Error(data.error || `AI сервер хариу өгөхгүй байна (HTTP ${response.status}). API хаяг болон deployment-ийг шалгана уу.`);
       }
       setMessages(current => [...current, { role: "assistant", content: data.answer }]);
       setRetryAvailable(false);
@@ -90,7 +90,7 @@ export default function ZayaTutor() {
     setLoading(true);
     setError("");
     try {
-      const response = await fetch("/api/tutor", {
+      const response = await fetch(`${TUTOR_API}/api/tutor`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ level, messages: messages.slice(-12) })
