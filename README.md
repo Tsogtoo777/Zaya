@@ -7,13 +7,13 @@ An original English-learning app for Mongolian-speaking learners.
 - CEFR A0–C1 vocabulary and lesson practice
 - Local progress, XP, saved words and flashcards
 - Four short A2 readings with Mongolian translations
-- Octo AI tutor API route (Gemini primary, Groq fallback)
+- Zaya AI tutor API route (Gemini primary, Groq fallback)
 
 ## Run locally
 `npm install`
 `npm run dev`
 
-## Enable Octo AI tutor
+## Enable Zaya AI tutor
 
 The AI chat UI is included, but it only answers after at least one provider key is configured.
 
@@ -22,7 +22,7 @@ The AI chat UI is included, but it only answers after at least one provider key 
 3. In Vercel → Zaya project → Settings → Environment Variables, add:
    - `GEMINI_API_KEY` (required for the primary provider)
    - `GROQ_API_KEY` (optional fallback)
-4. Add them to Preview first, redeploy the Preview, and test the Octo AI tab. Add Production only after the preview works.
+4. Add them to Preview first, redeploy the Preview, and test the Zaya AI tab. Add Production only after the preview works.
 
 Never add provider keys to frontend code, `VITE_*` variables, Git commits, or chat messages. The API route reads them server-side only.
 
