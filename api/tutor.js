@@ -1,0 +1,105 @@
+const SYSTEM_PROMPT = `You are Zaya's friendly English tutor for Mongolian-speaking learners.
+Teach English from CEFR A0 to C1. Reply primarily in clear Mongolian, while using English examples naturally.
+Correct the learner's English gently. When they make a mistake, show:
+1) Their original sentence
+2) The corrected sentence
+3) A short Mongolian explanation
+4) One simple practice example
+Adapt difficulty to the learner's selected CEFR level. For A0/A1, use short sentences and basic vocabulary. For higher levels, gradually increase complexity.
+Ask one useful follow-up question when it helps the lesson continue. Be encouraging, concise, accurate and patient.
+Do not claim to be a human teacher. If you are unsure, say so. Do not invent facts about the learner.
+Do not provide unrelated long essays. Keep most replies under 180 words unless the learner asks for detail.`;
+
+const rateBuckets = new Map();
+function send(res, status, payload) {
+  res.statusCode = status;
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  res.setHeader("Cache-Control", "no-store");
+  res.end(JSON.stringify(payload));
+}
+function allowRequest(req) {
+  const ip = String(req.headers["x-forwarded-for"] || req.socket?.remoteAddress || "unknown").split(",")[0].trim();
+  const now = Date.now();
+  const bucket = rateBuckets.get(ip);
+  if (!bucket || now - bucket.start > 60_000) {
+    rateBuckets.set(ip, { start: now, count: 1 });
+    return true;
+  }
+  if (bucket.count >= 12) return false;
+  bucket.count += 1;
+  return true;
+}
+function extractGeminiText(data) {
+  if (typeof data?.output_text === "string" && data.output_text.trim()) return data.output_text.trim();
+  const parts = (data?.steps || []).flatMap(step => step?.type === "model_output" ? (step.content || []) : []);
+  return parts.map(part => part?.text || "").filter(Boolean).join("\n").trim();
+}
+export default async function handler(req, res) {
+  if (req.method !== "POST") {
+    res.setHeader("Allow", "POST");
+    return send(res, 405, { error: "POST хүсэлт ашиглана уу." });
+  }
+  if (!allowRequest(req)) return send(res, 429, { error: "Түр хүлээгээд дахин оролдоорой. Нэг минутын хүсэлтийн хязгаарт хүрлээ." });
+
+  const body = req.body && typeof req.body === "object" ? req.body : {};
+  const level = ["A0", "A1", "A2", "B1", "B2", "C1"].includes(body.level) ? body.level : "A1";
+  const messages = Array.isArray(body.messages) ? body.messages.slice(-12) : [];
+  const clean = messages.map(m => ({
+    role: m?.role === "assistant" ? "assistant" : "user",
+    content: typeof m?.content === "string" ? m.content.trim().slice(0, 1600) : ""
+  })).filter(m => m.content);
+  if (!clean.length || clean[clean.length - 1].role !== "user") {
+    return send(res, 400, { error: "Асуултаа бичээд дахин илгээнэ үү." });
+  }
+  const transcript = clean.map(m => (m.role === "assistant" ? "Zaya tutor" : "Learner") + ": " + m.content).join("\n\n");
+  const input = "Learner's CEFR level: " + level + "\n\nConversation so far:\n" + transcript + "\n\nReply to the learner's latest message.";
+  const geminiKey = process.env.GEMINI_API_KEY;
+  const groqKey = process.env.GROQ_API_KEY;
+  if (!geminiKey && !groqKey) return send(res, 503, { error: "AI багш одоогоор тохируулагдаагүй байна. API түлхүүр нэмсний дараа ажиллана.", code: "AI_NOT_CONFIGURED" });
+
+  if (geminiKey) {
+    try {
+      const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
+        body: JSON.stringify({
+          model: process.env.GEMINI_MODEL || "gemini-3.8-flash",
+          input,
+          system_instruction: SYSTEM_PROMPT,
+          store: false,
+          background: false
+        }),
+        signal: AbortSignal.timeout(25_000)
+      });
+      const data = await response.json().catch(() => ({}));
+      const answer = extractGeminiText(data);
+      if (response.ok && answer) return send(res, 200, { answer, provider: "Gemini" });
+      if (!groqKey) return send(res, response.status === 429 ? 429 : 502, { error: response.status === 429 ? "Gemini-ийн үнэгүй хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой." : "Gemini хариу өгөхөд алдаа гарлаа. Түлхүүр болон загварын тохиргоог шалгана уу." });
+    } catch {
+      if (!groqKey) return send(res, 504, { error: "AI багштай холбогдож чадсангүй. Дахин оролдоно уу." });
+    }
+  }
+
+  if (groqKey) {
+    try {
+      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: "Bearer " + groqKey },
+        body: JSON.stringify({
+          model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",
+          messages: [{ role: "system", content: SYSTEM_PROMPT + "\nLearner's CEFR level: " + level }, ...clean],
+          max_completion_tokens: 700,
+          temperature: 0.4
+        }),
+        signal: AbortSignal.timeout(25_000)
+      });
+      const data = await response.json().catch(() => ({}));
+      const answer = data?.choices?.[0]?.message?.content;
+      if (response.ok && typeof answer === "string" && answer.trim()) return send(res, 200, { answer: answer.trim(), provider: "Groq" });
+      return send(res, response.status === 429 ? 429 : 502, { error: response.status === 429 ? "Gemini болон Groq-ийн түр хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой." : "Нөөц AI холболт хариу өгөхөд алдаа гарлаа." });
+    } catch {
+      return send(res, 504, { error: "AI багштай холбогдож чадсангүй. Дахин оролдоно уу." });
+    }
+  }
+  return send(res, 503, { error: "AI үйлчилгээ түр боломжгүй байна." });
+}
