@@ -3881,7 +3881,7 @@ export const words = ([
 {en:"rough",mn:"барзгар; ширүүн; ойролцоо",ipa:"/rʌf/",pos:"adjective",example:"The vehicle travelled over rough ground.",translation:"Тээврийн хэрэгсэл бартаатай газраар явсан.",level:"B1"},
 {en:"roughly",mn:"ойролцоогоор; бүдүүн тоймоор",ipa:"/ˈrʌfli/",pos:"adverb",example:"The repair will take roughly three hours.",translation:"Засвар ойролцоогоор гурван цаг үргэлжилнэ.",level:"B1"},
 {en:"routine",mn:"тогтмол; хэвшсэн ажил",ipa:"/ruːˈtiːn/",pos:"noun",example:"The daily inspection is part of the normal routine.",translation:"Өдөр тутмын үзлэг хэвийн ажлын хуваарийн нэг хэсэг юм.",level:"B1"},
-{en:"routinely",mn:"тогтмол; хэвшмэл байдлаар",ipa:"/ruːˈtiːnli/",pos:"adverb",example:"The filters are routinely checked during maintenance.",translation:"Засвар үйлчилгээний үеэр шүүлтүүрүүдийг тогтмол шалгадаг.",level:"B1"},,
+{en:"routinely",mn:"тогтмол; хэвшмэл байдлаар",ipa:"/ruːˈtiːnli/",pos:"adverb",example:"The filters are routinely checked during maintenance.",translation:"Засвар үйлчилгээний үеэр шүүлтүүрүүдийг тогтмол шалгадаг.",level:"B1"},
 {en:"absolute",mn:"туйлын; бүрэн",ipa:"/ˈæbsəluːt/",pos:"adjective",example:"We need absolute confidence in the safety system.",translation:"Бид аюулгүй ажиллагааны системд бүрэн итгэлтэй байх хэрэгтэй.",level:"B1"},
 {en:"accuse",mn:"буруутгах; яллах",ipa:"/əˈkjuːz/",pos:"verb",example:"They accused the supplier of delivering damaged parts.",translation:"Тэд нийлүүлэгчийг гэмтэлтэй эд анги нийлүүлсэн гэж буруутгав.",level:"B1"},
 {en:"adjust",mn:"тохируулах; тааруулах",ipa:"/əˈdʒʌst/",pos:"verb",example:"You can adjust the screen brightness here.",translation:"Энд дэлгэцийн гэрлийг тохируулж болно.",level:"B1"},
