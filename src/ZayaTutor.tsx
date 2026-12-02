@@ -26,10 +26,25 @@ export default function ZayaTutor() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [retryAvailable, setRetryAvailable] = useState(false);
+  const [apiStatus, setApiStatus] = useState("checking");
+  const [apiProviders, setApiProviders] = useState<string[]>([]);
   const [listening, setListening] = useState(false);
   const [voiceLanguage, setVoiceLanguage] = useState("en-GB");
   const recognition = useRef<any>(null);
   const chatEnd = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/tutor")
+      .then(response => response.ok ? response.json() : Promise.reject(new Error("status")))
+      .then(data => {
+        if (!active) return;
+        setApiStatus(data.configured ? "ready" : "missing");
+        setApiProviders(Array.isArray(data.providers) ? data.providers : []);
+      })
+      .catch(() => { if (active) setApiStatus("unknown"); });
+    return () => { active = false; };
+  }, []);
 
   useEffect(() => {
     chatEnd.current?.scrollIntoView({ behavior: "smooth", block: "end" });
@@ -144,7 +159,7 @@ export default function ZayaTutor() {
   return <section className="tutor-page">
     <div className="tutor-heading">
       <div className="tutor-portrait"><img src={zayaMascot} alt="Zaya AI багшийн дүр"/></div>
-      <div><span className="eyebrow">YOUR PERSONAL ENGLISH TEACHER</span><h1>Zaya AI</h1><p>Чиний түвшинд тохирсон англи хэлний хувийн багш</p><span className="tutor-online"><i/> AI багш бэлэн</span></div>
+      <div><span className="eyebrow">YOUR PERSONAL ENGLISH TEACHER</span><h1>Zaya AI</h1><p>Чиний түвшинд тохирсон англи хэлний хувийн багш</p><span className={"tutor-online " + (apiStatus === "missing" || apiStatus === "unknown" ? "offline" : "")}><i/>{apiStatus === "checking" ? "AI тохиргоо шалгаж байна…" : apiStatus === "ready" ? "API тохиргоо бэлэн" + (apiProviders.length ? " · " + apiProviders.join(" + ") : "") : apiStatus === "missing" ? "AI API түлхүүр тохируулаагүй" : "AI серверийн төлөв тодорхойгүй"}</span></div>
     </div>
     <div className="tutor-plan">
       <div className="tutor-plan-title"><span><Target size={17}/> Өнөөдрийн 10 минут</span><small>Өдөр бүр бага багаар</small></div>
