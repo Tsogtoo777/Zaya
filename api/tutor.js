@@ -60,7 +60,7 @@ export default async function handler(req, res) {
 
   if (geminiKey) {
     const preferredModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
-    const modelCandidates = [...new Set([preferredModel, "gemini-3.5-flash", "gemini-3.1-flash-lite"])];
+    const modelCandidates = [...new Set([preferredModel, "gemini-3.6-flash", "gemini-3.5-flash-lite"])];
     let lastGeminiError = null;
     // Use Google's documented generateContent REST endpoint and standard chat contents.
     const contents = clean.map(m => ({
@@ -73,7 +73,7 @@ export default async function handler(req, res) {
           method: "POST",
           headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
           body: JSON.stringify({
-            systemInstruction: { parts: [{ text: SYSTEM_PROMPT + "\\nLearner's CEFR level: " + level }] },
+            systemInstruction: { parts: [{ text: SYSTEM_PROMPT + "\nLearner's CEFR level: " + level }] },
             contents,
             generationConfig: { temperature: 0.4, maxOutputTokens: 700 }
           }),
@@ -83,7 +83,7 @@ export default async function handler(req, res) {
         const answer = (data?.candidates || [])
           .flatMap(candidate => candidate?.content?.parts || [])
           .map(part => part?.text || "")
-          .filter(Boolean).join("\\n").trim();
+          .filter(Boolean).join("\n").trim();
         if (response.ok && answer) {
           if (model !== preferredModel) console.warn("[Zaya AI] Gemini fallback model succeeded", { model });
           return send(res, 200, { answer, provider: "Gemini", model });
