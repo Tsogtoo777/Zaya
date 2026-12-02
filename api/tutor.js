@@ -59,37 +59,51 @@ export default async function handler(req, res) {
   if (!geminiKey && !groqKey) return send(res, 503, { error: "AI багш одоогоор тохируулагдаагүй байна. API түлхүүр нэмсний дараа ажиллана.", code: "AI_NOT_CONFIGURED" });
 
   if (geminiKey) {
-    try {
-      const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
-        body: JSON.stringify({
-          model: process.env.GEMINI_MODEL || "gemini-3.8-flash",
-          input,
-          system_instruction: SYSTEM_PROMPT,
-          store: false,
-          background: false
-        }),
-        signal: AbortSignal.timeout(25_000)
-      });
-      const data = await response.json().catch(() => ({}));
-      const answer = extractGeminiText(data);
-      if (response.ok && answer) return send(res, 200, { answer, provider: "Gemini" });
-      const providerMessage = typeof data?.error?.message === "string" ? data.error.message.slice(0, 260) : "No provider error detail returned";
-      console.error("[Zaya AI] Gemini API error", { status: response.status, statusText: response.statusText, message: providerMessage, model: process.env.GEMINI_MODEL || "gemini-3.8-flash" });
-      if (!groqKey) {
-        const error = response.status === 429
-          ? "Gemini-ийн үнэгүй хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой."
-          : response.status === 400
-            ? "Gemini хүсэлтийг буцаалаа (400). Загвар эсвэл хүсэлтийн тохиргоо буруу байж магадгүй."
-            : response.status === 401 || response.status === 403
-              ? "Gemini API түлхүүр хүчингүй эсвэл API-ийн эрхийн тохиргоо буруу байна."
-              : "Gemini API алдаа (" + response.status + "): " + providerMessage;
-        return send(res, response.status === 429 ? 429 : 502, { error, code: "GEMINI_API_ERROR", providerStatus: response.status });
+    const preferredModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
+    const modelCandidates = [...new Set([preferredModel, "gemini-3.6-flash", "gemini-3.5-flash-lite"])];
+    let lastGeminiError = null;
+    for (const model of modelCandidates) {
+      try {
+        const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
+          body: JSON.stringify({
+            model,
+            input,
+            system_instruction: SYSTEM_PROMPT,
+            store: false,
+            background: false
+          }),
+          signal: AbortSignal.timeout(20_000)
+        });
+        const data = await response.json().catch(() => ({}));
+        const answer = extractGeminiText(data);
+        if (response.ok && answer) {
+          if (model !== preferredModel) console.warn("[Zaya AI] Gemini fallback model succeeded", { model });
+          return send(res, 200, { answer, provider: "Gemini", model });
+        }
+        const providerMessage = typeof data?.error?.message === "string" ? data.error.message.slice(0, 260) : "No provider error detail returned";
+        lastGeminiError = { status: response.status, message: providerMessage, model };
+        console.error("[Zaya AI] Gemini API error", lastGeminiError);
+        // Retry another stable Flash model only for temporary capacity/rate/server errors.
+        if (![429, 500, 502, 503, 504].includes(response.status)) break;
+      } catch (error) {
+        lastGeminiError = { status: 0, message: error instanceof Error ? error.message : String(error), model };
+        console.error("[Zaya AI] Gemini request failed", lastGeminiError);
       }
-    } catch (error) {
-      console.error("[Zaya AI] Gemini request failed", { message: error instanceof Error ? error.message : String(error) });
-      if (!groqKey) return send(res, 504, { error: "Gemini серверт холбогдож чадсангүй. Сүлжээ эсвэл timeout асуудал байж магадгүй.", code: "GEMINI_NETWORK_ERROR" });
+    }
+    if (!groqKey) {
+      const status = lastGeminiError?.status || 503;
+      const error = status === 429
+        ? "Gemini-ийн түр хэрэглээний хязгаарт хүрлээ. Хэсэг хүлээгээд дахин оролдоорой."
+        : status === 503 || status === 500 || status === 502 || status === 504
+          ? "Gemini-ийн сервер ачаалалтай байна. Zaya өөр загвараар дахин оролдсон ч одоогоор холбогдож чадсангүй. Түр хүлээгээд дахин илгээнэ үү."
+          : status === 401 || status === 403
+            ? "Gemini API түлхүүр хүчингүй эсвэл API-ийн эрхийн тохиргоо буруу байна."
+            : status === 400
+              ? "Gemini хүсэлтийг буцаалаа (400). Загвар эсвэл хүсэлтийн тохиргоог шалгана уу."
+              : "Gemini API алдаа (" + status + "): " + (lastGeminiError?.message || "Unknown error");
+      return send(res, status === 429 ? 429 : 502, { error, code: "GEMINI_API_ERROR", providerStatus: status });
     }
   }
 
