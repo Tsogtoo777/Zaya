@@ -7,6 +7,7 @@ on:
       - feature/zaya-free-ai-tutor
     paths:
       - "src/**"
+      - "assets/**"
       - "api/**"
       - "package.json"
       - "capacitor.config.ts"
@@ -29,7 +30,7 @@ jobs:
 
       - name: Build web app
         env:
-          VITE_API_BASE_URL: https://zaya-git-feature-zaya-free-ai-tutor-merlinrem247-5673.vercel.app
+          VITE_API_BASE_URL: https://zaya-merlinrem247-5673.vercel.app
         run: npm run build
 
       - name: Add Android platform
@@ -37,6 +38,18 @@ jobs:
 
       - name: Sync Android platform
         run: npx cap sync android
+
+      - name: Apply Zaya launcher icon
+        run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
+          mkdir -p android/app/src/main/res/mipmap-hdpi android/app/src/main/res/mipmap-mdpi android/app/src/main/res/mipmap-xhdpi android/app/src/main/res/mipmap-xxhdpi android/app/src/main/res/mipmap-xxxhdpi
+          for spec in "mdpi:48" "hdpi:72" "xhdpi:96" "xxhdpi:144" "xxxhdpi:192"; do
+            density="${spec%%:*}"
+            size="${spec##*:}"
+            for name in ic_launcher.png ic_launcher_round.png ic_launcher_foreground.png; do
+              convert assets/zaya-icon.svg -resize "${size}x${size}" "android/app/src/main/res/mipmap-${density}/${name}"
+            done
+          done
 
       - name: Set up Java
         uses: actions/setup-java@v4
