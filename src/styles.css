@@ -214,3 +214,16 @@ body{background:#160f25;color:#fbf8ff}
  .lesson-player h1{font-size:clamp(21px,5.8vw,25px);line-height:1.25}
  .question-word{font-size:clamp(30px,8vw,38px);flex-wrap:wrap}
 }
+
+
+/* Quality pass: reading, saved-card empty state, keyboard focus and safe-area polish */
+.story-reading{margin:18px 0;padding:18px;border:1px solid #4b405d;border-radius:16px;background:#191720;color:#f0eaf8;font-size:15px;line-height:1.85;white-space:pre-line}
+.story-reading details{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff18;color:#cfc3e4}
+.story-reading summary{cursor:pointer;font-weight:800;color:#c6a7ff}
+.story-reading details p{margin-bottom:0;color:#c9c2d1}
+.card-empty{margin-top:22px}
+.card-empty .purple-btn{max-width:260px;margin:18px auto 0}
+.octo-app{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+.bottom-nav{padding-bottom:env(safe-area-inset-bottom)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #d2b5ff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
