@@ -46,10 +46,21 @@ jobs:
           for spec in "mdpi:48" "hdpi:72" "xhdpi:96" "xxhdpi:144" "xxxhdpi:192"; do
             density="${spec%%:*}"
             size="${spec##*:}"
-            for name in ic_launcher.png ic_launcher_round.png ic_launcher_foreground.png; do
-              convert assets/zaya-icon.svg -resize "${size}x${size}" "android/app/src/main/res/mipmap-${density}/${name}"
-            done
+            convert assets/zaya-icon.svg -resize "${size}x${size}" "android/app/src/main/res/mipmap-${density}/ic_launcher.png"
+            cp "android/app/src/main/res/mipmap-${density}/ic_launcher.png" "android/app/src/main/res/mipmap-${density}/ic_launcher_round.png"
           done
+          mkdir -p android/app/src/main/res/drawable android/app/src/main/res/mipmap-anydpi-v26
+          convert assets/zaya-icon.svg -resize 432x432 -gravity center -background none -extent 432x432 android/app/src/main/res/drawable/ic_launcher_foreground.png
+          cat > android/app/src/main/res/drawable/ic_launcher_background.xml <<'EOF'
+          <resources><color name="ic_launcher_background">#21102F</color></resources>
+          EOF
+          cat > android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml <<'EOF'
+          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+            <background android:drawable="@drawable/ic_launcher_background"/>
+            <foreground android:drawable="@drawable/ic_launcher_foreground"/>
+          </adaptive-icon>
+          EOF
+          cp android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
 
       - name: Set up Java
         uses: actions/setup-java@v4
