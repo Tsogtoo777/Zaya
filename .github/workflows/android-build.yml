@@ -30,7 +30,7 @@ jobs:
 
       - name: Build web app
         env:
-          VITE_API_BASE_URL: https://zaya-git-feature-zaya-free-ai-tutor-merlinrem247-5673.vercel.app
+          VITE_API_BASE_URL: https://zaya-roan-alpha.vercel.app
         run: npm run build
 
       - name: Add Android platform
