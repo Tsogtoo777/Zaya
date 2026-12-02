@@ -60,32 +60,37 @@ export default async function handler(req, res) {
 
   if (geminiKey) {
     const preferredModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
-    const modelCandidates = [...new Set([preferredModel, "gemini-3.6-flash", "gemini-3.5-flash-lite"])];
+    const modelCandidates = [...new Set([preferredModel, "gemini-3.5-flash", "gemini-3.1-flash-lite"])];
     let lastGeminiError = null;
+    // Use Google's documented generateContent REST endpoint and standard chat contents.
+    const contents = clean.map(m => ({
+      role: m.role === "assistant" ? "model" : "user",
+      parts: [{ text: m.content }]
+    }));
     for (const model of modelCandidates) {
       try {
-        const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+        const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
           method: "POST",
           headers: { "Content-Type": "application/json", "x-goog-api-key": geminiKey },
           body: JSON.stringify({
-            model,
-            input,
-            system_instruction: SYSTEM_PROMPT,
-            store: false,
-            background: false
+            systemInstruction: { parts: [{ text: SYSTEM_PROMPT + "\\nLearner's CEFR level: " + level }] },
+            contents,
+            generationConfig: { temperature: 0.4, maxOutputTokens: 700 }
           }),
           signal: AbortSignal.timeout(20_000)
         });
         const data = await response.json().catch(() => ({}));
-        const answer = extractGeminiText(data);
+        const answer = (data?.candidates || [])
+          .flatMap(candidate => candidate?.content?.parts || [])
+          .map(part => part?.text || "")
+          .filter(Boolean).join("\\n").trim();
         if (response.ok && answer) {
           if (model !== preferredModel) console.warn("[Zaya AI] Gemini fallback model succeeded", { model });
           return send(res, 200, { answer, provider: "Gemini", model });
         }
         const providerMessage = typeof data?.error?.message === "string" ? data.error.message.slice(0, 260) : "No provider error detail returned";
         lastGeminiError = { status: response.status, message: providerMessage, model };
-        console.error("[Zaya AI] Gemini API error", lastGeminiError);
-        // Retry another stable Flash model only for temporary capacity/rate/server errors.
+        console.error("[Zaya AI] Gemini generateContent error", lastGeminiError);
         if (![429, 500, 502, 503, 504].includes(response.status)) break;
       } catch (error) {
         lastGeminiError = { status: 0, message: error instanceof Error ? error.message : String(error), model };
@@ -97,7 +102,7 @@ export default async function handler(req, res) {
       const error = status === 429
         ? "Gemini-ийн түр хэрэглээний хязгаарт хүрлээ. Хэсэг хүлээгээд дахин оролдоорой."
         : status === 503 || status === 500 || status === 502 || status === 504
-          ? "Gemini-ийн сервер ачаалалтай байна. Zaya өөр загвараар дахин оролдсон ч одоогоор холбогдож чадсангүй. Түр хүлээгээд дахин илгээнэ үү."
+          ? "Gemini-ийн сервер ачаалалтай байна. Боломжтой загваруудаар дахин оролдсон ч холбогдож чадсангүй. Түр хүлээгээд дахин илгээнэ үү."
           : status === 401 || status === 403
             ? "Gemini API түлхүүр хүчингүй эсвэл API-ийн эрхийн тохиргоо буруу байна."
             : status === 400
