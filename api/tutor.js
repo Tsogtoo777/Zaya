@@ -71,8 +71,8 @@ export default async function handler(req, res) {
   if (!geminiKey && !groqKey) return send(res, 503, { error: "AI багш одоогоор тохируулагдаагүй байна. API түлхүүр нэмсний дараа ажиллана.", code: "AI_NOT_CONFIGURED" });
 
   if (geminiKey) {
-    const preferredModel = process.env.GEMINI_MODEL || "gemini-3.8-flash";
-    const modelCandidates = [...new Set([preferredModel, "gemini-3.6-flash", "gemini-3.5-flash-lite"])];
+    const preferredModel = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+    const modelCandidates = [...new Set([preferredModel, "gemini-2.0-flash"])];
     let lastGeminiError = null;
     // Use Google's documented generateContent REST endpoint and standard chat contents.
     const contents = clean.map(m => ({
