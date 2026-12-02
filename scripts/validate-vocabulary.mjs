@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 
 const source = readFileSync("src/Vocabulary.tsx", "utf8");
-const pattern = /\{en:"([^"]+)",mn:"([^"]*)",ipa:"([^"]*)",pos:"([^"]*)",example:"([^"]*)",translation:"([^"]*)",level:"(A1|A2|B1|B2|C1)"\}/g;
+const pattern = /\{en:"([^"]+)",mn:"([^"]*)",ipa:"([^"]*)",pos:"([^"]*)",example:"([^"]*)",translation:"([^"]*)",level:"(A0|A1|A2|B1|B2|C1)"\}/g;
 const entries = [...source.matchAll(pattern)].map((m) => ({
   en: m[1], mn: m[2], ipa: m[3], pos: m[4],
   example: m[5], translation: m[6], level: m[7],
@@ -27,7 +27,7 @@ for (const [index, word] of entries.entries()) {
   }
 }
 
-const counts = Object.fromEntries(["A1", "A2", "B1", "B2", "C1"].map(
+const counts = Object.fromEntries(["A0", "A1", "A2", "B1", "B2", "C1"].map(
   (level) => [level, entries.filter((word) => word.level === level).length]
 ));
 
