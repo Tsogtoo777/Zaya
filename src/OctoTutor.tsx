@@ -54,7 +54,7 @@ export default function OctoTutor() {
   return <section className="tutor-page">
     <div className="tutor-heading">
       <div className="tutor-avatar"><Sparkles size={25}/></div>
-      <div><span className="eyebrow">YOUR PERSONAL ENGLISH COACH</span><h1>Octo AI багш</h1><p>Англиар ярилц · Алдаагаа зас · Өдөр бүр ахиц гарга</p></div>
+      <div><span className="eyebrow">YOUR PERSONAL ENGLISH TEACHER</span><h1>Zaya AI багш</h1><p>Англиар ярилц · Алдаагаа зас · Өдөр бүр ахиц гарга</p></div>
     </div>
     <div className="tutor-level">
       <label htmlFor="tutor-level">Миний түвшин</label>
