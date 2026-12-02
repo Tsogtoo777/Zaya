@@ -261,3 +261,30 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 .tutor-compose .purple-btn:disabled{opacity:.45;cursor:not-allowed}
 .tutor-disclaimer{font-size:10px;line-height:1.55;color:#9e91ad;margin:10px 4px}
 @media(max-width:480px){.tutor-page{padding:5px 0 20px}.tutor-chat{max-height:48vh;min-height:230px}.tutor-level{padding:10px}.tutor-heading{gap:10px}.tutor-heading p{font-size:12px}.tutor-message{max-width:98%}}
+
+/* Zaya AI tutor experience */
+.tutor-portrait{width:76px;height:76px;flex:0 0 76px;border-radius:23px;overflow:hidden;border:2px solid #9b69d8;background:#2a1d3d;box-shadow:0 8px 24px #8b5cf644}
+.tutor-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.tutor-online{display:inline-flex;align-items:center;gap:6px;margin-top:7px;color:#9cdbb4;font-size:11px;font-weight:700}
+.tutor-online i{width:7px;height:7px;border-radius:50%;background:#5bd58b;box-shadow:0 0 0 3px #5bd58b22}
+.tutor-plan{border:1px solid #49345f;border-radius:16px;background:linear-gradient(130deg,#261a38,#1c1a2b);padding:14px;margin:16px 0}
+.tutor-plan-title{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:11px}
+.tutor-plan-title span{display:flex;align-items:center;gap:7px;color:#e8d9fa;font-size:13px;font-weight:800}
+.tutor-plan-title span svg{color:#c59af5}
+.tutor-plan-title small{font-size:10px;color:#a99ab9}
+.tutor-task-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tutor-task-grid button{min-width:0;text-align:left;padding:11px;border:1px solid #503a68;border-radius:12px;background:#30213f;color:#f4ebff;display:flex;flex-direction:column;gap:5px}
+.tutor-task-grid button:disabled{opacity:.5}
+.tutor-task-grid button b{font-size:12px}
+.tutor-task-grid button small{font-size:10px;color:#bca9cf;line-height:1.4}
+.tutor-task-grid button span{display:flex;align-items:center;gap:4px;margin-top:4px;color:#d0a9ff;font-size:10px;font-weight:800}
+.tutor-message-avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.tutor-speech-actions{display:flex;gap:7px;margin-top:9px;flex-wrap:wrap}
+.tutor-speech-actions button{display:flex;align-items:center;gap:5px;border:1px solid #60477b;background:#30213f;color:#d8c0f5;border-radius:16px;padding:5px 9px;font-size:10px;font-weight:700}
+.tutor-voice-settings{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:9px 3px;color:#b9a9ca;font-size:11px}
+.tutor-voice-settings select{background:#30213f;color:#eee1ff;border:1px solid #60477b;border-radius:8px;padding:5px 7px;font-size:11px}
+.tutor-voice-settings small{color:#9587a5;font-size:10px}
+.tutor-compose .tutor-mic{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid #624a7c;border-radius:12px;background:#30213f;color:#d9baff}
+.tutor-compose .tutor-mic.listening{background:#642d47;border-color:#b44c72;color:#ffd9e5;animation:tutorPulse .8s ease-in-out infinite alternate}
+.tutor-compose .tutor-mic:disabled{opacity:.4}
+@media(max-width:560px){.tutor-portrait{width:64px;height:64px;flex-basis:64px;border-radius:19px}.tutor-task-grid{grid-template-columns:1fr}.tutor-task-grid button{display:grid;grid-template-columns:1fr auto;align-items:center}.tutor-task-grid button small{grid-column:1}.tutor-task-grid button span{grid-column:2;grid-row:1/3;align-self:center}.tutor-plan-title small{display:none}.tutor-voice-settings{gap:6px}}
