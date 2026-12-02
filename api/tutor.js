@@ -75,9 +75,21 @@ export default async function handler(req, res) {
       const data = await response.json().catch(() => ({}));
       const answer = extractGeminiText(data);
       if (response.ok && answer) return send(res, 200, { answer, provider: "Gemini" });
-      if (!groqKey) return send(res, response.status === 429 ? 429 : 502, { error: response.status === 429 ? "Gemini-ийн үнэгүй хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой." : "Gemini хариу өгөхөд алдаа гарлаа. Түлхүүр болон загварын тохиргоог шалгана уу." });
-    } catch {
-      if (!groqKey) return send(res, 504, { error: "AI багштай холбогдож чадсангүй. Дахин оролдоно уу." });
+      const providerMessage = typeof data?.error?.message === "string" ? data.error.message.slice(0, 260) : "No provider error detail returned";
+      console.error("[Zaya AI] Gemini API error", { status: response.status, statusText: response.statusText, message: providerMessage, model: process.env.GEMINI_MODEL || "gemini-3.8-flash" });
+      if (!groqKey) {
+        const error = response.status === 429
+          ? "Gemini-ийн үнэгүй хэрэглээний хязгаарт хүрлээ. Дараа дахин оролдоорой."
+          : response.status === 400
+            ? "Gemini хүсэлтийг буцаалаа (400). Загвар эсвэл хүсэлтийн тохиргоо буруу байж магадгүй."
+            : response.status === 401 || response.status === 403
+              ? "Gemini API түлхүүр хүчингүй эсвэл API-ийн эрхийн тохиргоо буруу байна."
+              : "Gemini API алдаа (" + response.status + "): " + providerMessage;
+        return send(res, response.status === 429 ? 429 : 502, { error, code: "GEMINI_API_ERROR", providerStatus: response.status });
+      }
+    } catch (error) {
+      console.error("[Zaya AI] Gemini request failed", { message: error instanceof Error ? error.message : String(error) });
+      if (!groqKey) return send(res, 504, { error: "Gemini серверт холбогдож чадсангүй. Сүлжээ эсвэл timeout асуудал байж магадгүй.", code: "GEMINI_NETWORK_ERROR" });
     }
   }
 
