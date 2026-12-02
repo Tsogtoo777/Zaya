@@ -25,6 +25,7 @@ export default function ZayaTutor() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [retryAvailable, setRetryAvailable] = useState(false);
   const [listening, setListening] = useState(false);
   const [voiceLanguage, setVoiceLanguage] = useState("en-GB");
   const recognition = useRef<any>(null);
@@ -46,6 +47,7 @@ export default function ZayaTutor() {
     setMessages(next);
     setInput("");
     setError("");
+    setRetryAvailable(false);
     setLoading(true);
     try {
       const response = await fetch("/api/tutor", {
@@ -58,8 +60,34 @@ export default function ZayaTutor() {
         throw new Error(data.error || "Zaya AI одоогоор хариу өгөх боломжгүй байна.");
       }
       setMessages(current => [...current, { role: "assistant", content: data.answer }]);
+      setRetryAvailable(false);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Холболт амжилтгүй боллоо. Дахин оролдоно уу.");
+      setRetryAvailable(true);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function retryLastMessage() {
+    if (loading || messages[messages.length - 1]?.role !== "user") return;
+    setLoading(true);
+    setError("");
+    try {
+      const response = await fetch("/api/tutor", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ level, messages: messages.slice(-12) })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || typeof data.answer !== "string") {
+        throw new Error(data.error || "Zaya AI одоогоор хариу өгөх боломжгүй байна.");
+      }
+      setMessages(current => [...current, { role: "assistant", content: data.answer }]);
+      setRetryAvailable(false);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Холболт амжилтгүй боллоо. Дахин оролдоно уу.");
+      setRetryAvailable(true);
     } finally {
       setLoading(false);
     }
@@ -127,7 +155,7 @@ export default function ZayaTutor() {
       <select id="tutor-level" value={level} onChange={e => setLevel(e.target.value)}>
         {["A0","A1","A2","B1","B2","C1"].map(item => <option key={item} value={item}>{item}</option>)}
       </select>
-      <button type="button" className="tutor-reset" onClick={() => { setMessages([welcome]); setError(""); }} title="Яриаг шинээр эхлүүлэх"><RotateCcw size={16}/> Шинэ яриа</button>
+      <button type="button" className="tutor-reset" onClick={() => { try { recognition.current?.stop(); } catch {} setListening(false); if ("speechSynthesis" in window) window.speechSynthesis.cancel(); setMessages([welcome]); setError(""); setRetryAvailable(false); }} title="Яриаг шинээр эхлүүлэх"><RotateCcw size={16}/> Шинэ яриа</button>
     </div>
     <div className="tutor-chat" aria-live="polite">
       {messages.map((message, index) => <div className={"tutor-message " + message.role} key={index}>
@@ -138,7 +166,7 @@ export default function ZayaTutor() {
       </div>)}
       {loading && <div className="tutor-message assistant"><span className="tutor-message-avatar"><img src={zayaMascot} alt="Zaya"/></span><div className="tutor-bubble"><small>ZAYA · AI БАГШ</small><p className="tutor-thinking">Бодож байна…</p></div></div>}
       <div ref={chatEnd}/>
-      {error && <div className="tutor-error" role="alert">{error}</div>}
+      {error && <div className="tutor-error" role="alert"><span>{error}</span>{retryAvailable && <button type="button" onClick={() => void retryLastMessage()} disabled={loading}>Дахин оролдох</button>}</div>}
     </div>
     {messages.length === 1 && <div className="tutor-starters"><b>Эсвэл эндээс эхлээрэй</b>{starters.map(item => <button type="button" key={item} onClick={() => void sendMessage(item)} disabled={loading}>{item}</button>)}</div>}
     <div className="tutor-voice-settings"><span>Дуугаар бичих хэл</span><select value={voiceLanguage} onChange={e => setVoiceLanguage(e.target.value)}><option value="en-GB">English (UK)</option><option value="en-US">English (US)</option></select><small>Микрофоны дэмжлэг браузераас хамаарна.</small></div>
