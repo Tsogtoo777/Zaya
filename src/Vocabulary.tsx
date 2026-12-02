@@ -3966,7 +3966,7 @@ export default function Vocabulary() {
  const [saved,setSaved] = useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem("zaya-bookmarks")||"[]")}catch{return[]}});
  const [expanded,setExpanded] = useState("");
  const filtered = useMemo(()=>words.filter(w=>(level==="ALL"||w.level===level)&&[w.en,w.mn,w.pos].some(v=>v.toLowerCase().includes(query.toLowerCase()))),[level,query]);
- const toggle = (word:string)=>setSaved(old=>{const next=old.includes(word)?old.filter(x=>x!==word):[...old,word];localStorage.setItem("zaya-bookmarks",JSON.stringify(next));return next;});
+ const toggle = (word:string)=>setSaved(old=>{const next=old.includes(word)?old.filter(x=>x!==word):[...old,word];try{localStorage.setItem("zaya-bookmarks",JSON.stringify(next))}catch{/* Keep this session usable if storage is blocked. */}window.dispatchEvent(new Event("zaya-bookmarks-changed"));return next;});
  const speak = (word:string)=>{if("speechSynthesis" in window){speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(word);utterance.lang="en-US";speechSynthesis.speak(utterance);}};
  return <section>
   <div className="page-heading"><small>ҮГИЙН САН · {words.length} ҮГ</small><h1>Өдөр бүр шинэ үг</h1><p>Түвшнээр шүүж, хайж, дуртай үгээ хадгалаарай.</p></div>
